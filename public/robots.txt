@@ -1,0 +1,33 @@
+# Adzzat — robots.txt
+# Allow content surfaces; block auth/admin/action flows; reference sitemap.
+
+User-agent: *
+Disallow: /admin/
+Disallow: /superadmin/
+Disallow: /apply/
+Disallow: /home
+Disallow: /profile
+Disallow: /settings
+Disallow: /notifications
+Disallow: /onboarding
+Disallow: /auth/
+Disallow: /success
+Disallow: /r/
+Disallow: /api/
+Allow: /share/
+
+# Explicit allow for AI engines — being surfaced in ChatGPT / Claude /
+# Perplexity / Gemini answers is high-value distribution for our content.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.adzzat.com/sitemap.xml

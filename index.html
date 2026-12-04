@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F1F4D" />
+
+  <!-- Default <title> + meta — overridden per-route by <SEO /> via React 19
+       native metadata hoisting. These exist so first-paint, no-JS crawlers,
+       and social-share fallbacks always have something coherent to read. -->
+  <title>Adzzat — Find top-tier remote AI training jobs</title>
+  <meta name="description"
+    content="Adzzat connects world-class AI engineers, ML researchers, and data scientists with top remote roles at high-impact companies. Browse curated AI jobs and apply in minutes." />
+  <link rel="canonical" href="https://www.adzzat.com/" />
+  <meta name="robots"
+    content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+
+  <!-- Open Graph defaults -->
+  <meta property="og:site_name" content="Adzzat" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Adzzat — Find top-tier remote AI training jobs" />
+  <meta property="og:description"
+    content="Adzzat connects world-class AI engineers, ML researchers, and data scientists with top remote roles at high-impact companies." />
+  <meta property="og:image" content="https://www.adzzat.com/adzzat-logo-full.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://www.adzzat.com/" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X large-image cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@adzzat" />
+  <meta name="twitter:title" content="Adzzat — Find top-tier remote AI training jobs" />
+  <meta name="twitter:description"
+    content="Adzzat connects world-class AI engineers, ML researchers, and data scientists with top remote roles at high-impact companies." />
+  <meta name="twitter:image" content="https://www.adzzat.com/adzzat-logo-full.png" />
+
+  <!-- Icons + manifest -->
+  <link rel="icon" type="image/png" href="/icon.png" />
+  <link rel="apple-touch-icon" href="/icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Font preconnect: warms the TLS handshake to fonts.gstatic.com so
+       the actual woff2 fetch starts ~150ms earlier on first paint. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Preconnect to the API origin so the first /api/v1/* call kicks
+       off without a fresh TLS handshake. dns-prefetch is a fallback
+       for browsers that don't honor preconnect early enough. -->
+  <link rel="dns-prefetch" href="https://api.adzzat.com">
+
+  <!-- Load fonts non-render-blocking: download with rel=preload, then
+       swap to a stylesheet on load. media="print" trick avoids the
+       initial render-blocking GET while still letting the browser
+       cache the file early. The <noscript> fallback covers the
+       <1% of crawlers / users with JS disabled. -->
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'">
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+  </noscript>
+
+  <!-- Preload the brand logo: appears above the fold on every public
+       route, so prioritizing its fetch shaves measurable LCP. -->
+  <link rel="preload" as="image" href="/adzzat-logo-full.png" fetchpriority="high">
+
+  <!-- Organization JSON-LD on the static shell — ensures every crawler sees
+       brand identity even if it doesn't execute JS. Per-route schemas are
+       layered on by <SEO /> at hydration. -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Adzzat",
+      "legalName": "Adzzat Inc.",
+      "url": "https://www.adzzat.com",
+      "logo": "https://www.adzzat.com/adzzat-logo-full.png",
+      "description": "Adzzat connects world-class AI engineers, ML researchers, and data scientists with top remote roles at high-impact companies.",
+      "email": "contact@adzzat.com",
+      "sameAs": [
+        "https://www.linkedin.com/company/adzzat/",
+        "https://www.instagram.com/adzzat/"
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Adzzat",
+      "url": "https://www.adzzat.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.adzzat.com/explore?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

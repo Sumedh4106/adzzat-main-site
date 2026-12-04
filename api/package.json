@@ -1,0 +1,10 @@
+{
+  "name": "aggregator-fe-api",
+  "version": "1.0.0",
+  "description": "Azure SWA API: PostHog reverse proxy so ad-blockers don't drop events.",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

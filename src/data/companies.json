@@ -1,0 +1,6244 @@
+[
+ {
+  "id": "mercor",
+  "name": "Mercor",
+  "site": "mercor.com",
+  "domains": [
+   "Multi-domain",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Code",
+   "Browser",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Santa Clara"
+  ],
+  "benchmarks": [
+   {
+    "name": "APEX",
+    "url": "https://www.mercor.com/blog/introducing-apex-agents/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert-built training data plus APEX/APEX-Agents benchmarks for economically valuable professional work; APEX-Agents uses high-context simulated professional workspaces and expert grading criteria.",
+  "acquiredBy": null,
+  "wsd": "mercor",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "handshake",
+  "name": "Handshake",
+  "site": "joinhandshake.com",
+  "domains": [
+   "Multi-domain",
+   "Legal",
+   "Finance",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC",
+   "Bangalore",
+   "Berlin"
+  ],
+  "benchmarks": [
+   {
+    "name": "Gandalf the Grader",
+    "url": "https://joinhandshake.com/research/ai/gandalf-the-grader/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "AI training and RL environment work; Gandalf is an open-source reactive agent-as-judge for grading stateful/semi-verifiable agent environments; BankerToolBench/BVB provide banking task and verifier evaluation assets.",
+  "acquiredBy": null,
+  "wsd": "handshake",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "scale",
+  "name": "Scale",
+  "site": "scale.com",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Computer use",
+   "Browser",
+   "Enterprise",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC",
+   "DC",
+   "London"
+  ],
+  "benchmarks": [
+   {
+    "name": "SWE-bench Pro",
+    "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Large-scale training data, post-training and RL environments with simulated APIs/MCP/GUI/desktop workflows, automated verifiers and coding benchmarks including SWE-Bench Pro.",
+  "acquiredBy": null,
+  "wsd": "scale",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "turing",
+  "name": "Turing",
+  "site": "turing.com",
+  "domains": [
+   "Code",
+   "Multi-domain",
+   "Enterprise",
+   "Science",
+   "Math",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Computer use",
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Palo Alto",
+   "Gurugram"
+  ],
+  "benchmarks": [
+   {
+    "name": "VLMBench",
+    "url": "https://vlm-bench.turing.com/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Frontier-model training and evaluation data with a strong coding focus; public VLMBench is a visible benchmark artifact.",
+  "acquiredBy": null,
+  "wsd": "turing",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "prolific",
+  "name": "Prolific",
+  "site": "prolific.com",
+  "domains": [
+   "Medical",
+   "Multi-domain",
+   "Legal",
+   "Finance",
+   "Robotics"
+  ],
+  "location": "London",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "HUMAINE Health",
+    "url": "https://www.prolific.com/benchmarks/humaine-health"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Human-data platform that connects AI teams with vetted participants and domain experts; its HUMAINE Health benchmark brings human evaluation to medical use cases.",
+  "acquiredBy": null,
+  "wsd": "prolific",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "toloka",
+  "name": "Toloka",
+  "site": "toloka.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Computer use",
+   "Enterprise",
+   "Math",
+   "Science",
+   "Robotics"
+  ],
+  "location": "Amsterdam",
+  "otherLocations": [
+   "Belgrade"
+  ],
+  "benchmarks": [
+   {
+    "name": "Toloka Arena",
+    "url": "https://toloka.ai/arena"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert-data company offering off-the-shelf datasets, RL gyms and human evaluation across coding, STEM and agentic tasks; runs the Toloka Arena leaderboard.",
+  "acquiredBy": null,
+  "wsd": "toloka",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "surge",
+  "name": "Surge",
+  "site": "surgehq.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Enterprise",
+   "Finance",
+   "Medical",
+   "Science",
+   "Math",
+   "Legal"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC",
+   "Seattle"
+  ],
+  "benchmarks": [
+   {
+    "name": "CoreCraft",
+    "url": "https://arxiv.org/abs/2602.16179"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "High-end human data and RL environments; CoreCraft / EnterpriseBench focuses on high-fidelity enterprise workflows and generalizable agents.",
+  "acquiredBy": null,
+  "wsd": "surge",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "snorkel",
+  "name": "Snorkel",
+  "site": "snorkel.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Science",
+   "Finance",
+   "Enterprise",
+   "Medical",
+   "Legal"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [
+   {
+    "name": "Senior SWE-Bench",
+    "url": "https://senior-swe-bench.snorkel.ai/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Frontier AI data lab delivering datasets, benchmarks, evaluations and custom post-training data; public work includes Senior SWE-Bench and agentic evaluations.",
+  "acquiredBy": null,
+  "wsd": "snorkel",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "micro1",
+  "name": "micro1",
+  "site": "micro1.ai",
+  "domains": [
+   "Multi-domain",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Code",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Realm",
+    "url": "https://www.micro1.ai/benchmark/realm-legal"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert data and RL/evaluation infrastructure; Realm exposes domain benchmarks in areas such as legal, pathology and financial reasoning; Cortex is positioned as an evaluation platform.",
+  "acquiredBy": null,
+  "wsd": "micro1",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "revelo",
+  "name": "Revelo",
+  "site": "revelo.com",
+  "domains": [
+   "Code",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "São Paulo"
+  ],
+  "benchmarks": [
+   {
+    "name": "Code Index",
+    "url": "https://research.revelo.com/code-index/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Latin American engineering talent network producing expert coding data for model training; publishes the Code Index.",
+  "acquiredBy": null,
+  "wsd": "revelo",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "afterquery",
+  "name": "AfterQuery",
+  "site": "afterquery.com",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Computer use",
+   "Browser",
+   "Finance",
+   "Legal",
+   "Medical"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC",
+   "Seattle"
+  ],
+  "benchmarks": [
+   {
+    "name": "AppBench",
+    "url": "https://www.afterquery.com/leaderboard/app-bench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Applied research/data lab providing expert data, agent/RL environments, computer-use trajectories and benchmarks; App-Bench is a public web-app generation benchmark.",
+  "acquiredBy": null,
+  "wsd": "afterquery",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "latch",
+  "name": "Latch",
+  "site": "latch.bio",
+  "domains": [
+   "Science",
+   "Security",
+   "Medical"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "benchmarks.bio",
+    "url": "https://benchmarks.bio/"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks"
+  ],
+  "description": "Life-science infrastructure and agentic AI benchmarks built around messy real biological data; benchmarks.bio includes multiple biology/science evaluations.",
+  "acquiredBy": null,
+  "wsd": "latch",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "patronus-ai",
+  "name": "Patronus AI",
+  "site": "patronus.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Finance",
+   "Enterprise",
+   "Computer use",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "FinanceBench",
+    "url": "https://arxiv.org/abs/2311.11944"
+   },
+   {
+    "name": "TRAIL",
+    "url": "https://arxiv.org/abs/2505.08638"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Evaluation platform and custom benchmarks/RL environments; FinanceBench covers financial QA and TRAIL covers trace reasoning / issue localization.",
+  "acquiredBy": null,
+  "wsd": "patronus-ai",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "contra-labs",
+  "name": "Contra Labs",
+  "site": "contralabs.com",
+  "domains": [
+   "Creative",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [
+   {
+    "name": "Frontier Design",
+    "url": "https://contralabs.com/frontierdesign"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Creative and coding data from Contra's network of independent designers and developers; Frontier Design evaluates models on real design work.",
+  "acquiredBy": null,
+  "wsd": "contra-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "datacurve",
+  "name": "Datacurve",
+  "site": "datacurve.ai",
+  "domains": [
+   "Code",
+   "Science",
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "DeepSWE",
+    "url": "https://deepswe.datacurve.ai/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Coding data and training infrastructure; DeepSWE is a public coding-agent research/benchmark artifact.",
+  "acquiredBy": null,
+  "wsd": "datacurve",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "halluminate",
+  "name": "Halluminate",
+  "site": "halluminate.ai",
+  "domains": [
+   "Finance",
+   "Enterprise",
+   "Computer use",
+   "Browser"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "WebBench",
+    "url": "https://github.com/Halluminate/WebBench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Managed environments and benchmarks for computer/browser agents, with finance and enterprise workflow emphasis; WebBench has ~2.5k browser read/action tasks.",
+  "acquiredBy": null,
+  "wsd": "halluminate",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "mechanize",
+  "name": "Mechanize",
+  "site": "mechanize.work",
+  "domains": [
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "GBA Eval",
+    "url": "https://www.mechanize.work/technical-blog/introducing-gba-eval/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Builds environments and evaluations aimed at automating software engineering; GBA Eval tests long-horizon coding by asking agents to build a Game Boy Advance emulator.",
+  "acquiredBy": null,
+  "wsd": "mechanize",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "pareto",
+  "name": "Pareto",
+  "site": "pareto.ai",
+  "domains": [
+   "Multi-domain",
+   "Tool use",
+   "Medical",
+   "Legal",
+   "Finance",
+   "Code",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Leap",
+    "url": "https://pareto.ai/blog/introducing-leapbench"
+   },
+   {
+    "name": "Attune",
+    "url": "https://pareto.ai/blog/introducing-attunebench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Expert data, tool-use environments and evaluations; LEAPBench and AttuneBench expose public benchmark work for agentic workflows.",
+  "acquiredBy": null,
+  "wsd": "pareto",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "proximal",
+  "name": "Proximal",
+  "site": "proximal.ai",
+  "domains": [
+   "Code",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Bangalore"
+  ],
+  "benchmarks": [
+   {
+    "name": "FrontierSWE",
+    "url": "https://github.com/Proximal-Labs/frontier-swe"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Research lab for coding data and long-horizon technical tasks; FrontierSWE targets ultra-long-horizon implementation, performance engineering and ML research challenges.",
+  "acquiredBy": null,
+  "wsd": "proximal",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "aptura",
+  "name": "Aptura",
+  "site": "aptura.ai",
+  "domains": [
+   "Finance",
+   "Enterprise",
+   "Medical",
+   "Legal"
+  ],
+  "location": "London",
+  "otherLocations": [
+   "SF"
+  ],
+  "benchmarks": [
+   {
+    "name": "SpreadsheetBench 2",
+    "url": "https://arxiv.org/abs/2606.29955"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Domain-specific enterprise/finance training and evaluation; SpreadsheetBench 2 measures end-to-end business spreadsheet workflows.",
+  "acquiredBy": null,
+  "wsd": "aptura",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "bespoke-labs",
+  "name": "Bespoke Labs",
+  "site": "bespokelabs.ai",
+  "domains": [
+   "Code",
+   "Multi-domain"
+  ],
+  "location": "Mountain View",
+  "otherLocations": [
+   "Menlo Park",
+   "Bangalore",
+   "SF"
+  ],
+  "benchmarks": [
+   {
+    "name": "OpenThoughts",
+    "url": "https://github.com/open-thoughts/open-thoughts"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Post-training/reasoning data and RL-for-agents research; public ecosystem work includes OpenThoughts and other open data/research tooling.",
+  "acquiredBy": null,
+  "wsd": "bespoke-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "collinear",
+  "name": "Collinear",
+  "site": "collinear.ai",
+  "domains": [
+   "Security",
+   "Enterprise",
+   "Multi-domain",
+   "Finance",
+   "Computer use",
+   "Science"
+  ],
+  "location": "Mountain View",
+  "otherLocations": [
+   "Sunnyvale"
+  ],
+  "benchmarks": [
+   {
+    "name": "CWE-bench",
+    "url": "https://cwe-bench.com/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Simulation environments for enterprise agents across APIs/workflows; public Curator Evals data complements commercial simulation work.",
+  "acquiredBy": null,
+  "wsd": "collinear",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "emulated",
+  "name": "Emulated",
+  "site": "emulated.so",
+  "domains": [
+   "ML",
+   "Science",
+   "Code",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SWE",
+    "url": "https://emulated.so/software-development-automation-benchmark"
+   },
+   {
+    "name": "Autoresearch",
+    "url": "https://www.autoresearch-bench.com/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Simulates production software systems for RL, targeting complex engineering tasks such as cloud migration, distributed-system debugging and infrastructure construction; publishes SDAB.",
+  "acquiredBy": null,
+  "wsd": "emulated",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "quesma",
+  "name": "Quesma",
+  "site": "quesma.com",
+  "domains": [
+   "Security",
+   "Code",
+   "Games"
+  ],
+  "location": "Warsaw",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "BinaryAudit",
+    "url": "https://github.com/QuesmaOrg/binaryaudit"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Agent simulation/evaluation with a security focus; BinaryAudit evaluates agents finding backdoors in compiled binaries.",
+  "acquiredBy": null,
+  "wsd": "quesma",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "reasoncore",
+  "name": "ReasonCore",
+  "site": "reasoncore.ai",
+  "domains": [
+   "Science",
+   "Code",
+   "Robotics",
+   "Finance",
+   "Math",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Benchmarks",
+    "url": "https://reasoncore.ai/benchmarks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Data and benchmark ecosystem spanning science, engineering, finance, coding and spatial reasoning; publishes benchmark artifacts through its benchmark hub.",
+  "acquiredBy": null,
+  "wsd": "reasoncore",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "abundant",
+  "name": "Abundant",
+  "site": "abundant.ai",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Enterprise",
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SWE-Marathon",
+    "url": "https://swe-marathon.org/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Data for agents and multimodal AI; SWE-Marathon evaluates autonomous long-horizon software work, including very large engineering tasks.",
+  "acquiredBy": null,
+  "wsd": "abundant",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "aviro",
+  "name": "Aviro",
+  "site": "aviro.ai",
+  "domains": [
+   "Code",
+   "ML",
+   "Computer use",
+   "Enterprise",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "C⁴",
+    "url": "https://www.aviro.ai/writeups/c4-ebla"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "RL environments and data for coding and ML engineering; published the C⁴ benchmark. Team from YC, Princeton and Georgia Tech.",
+  "acquiredBy": null,
+  "wsd": "aviro",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "benchflow",
+  "name": "BenchFlow",
+  "site": "benchflow.ai",
+  "domains": [
+   "Enterprise",
+   "Browser",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SkillsBench",
+    "url": "https://huggingface.co/datasets/benchflow/benchmarks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Stateful enterprise/browser environments, benchmarks and runtime infrastructure; SkillsBench and ClawsBench cover agent skills and mock workplace systems.",
+  "acquiredBy": null,
+  "wsd": "benchflow",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "cua",
+  "name": "Cua",
+  "site": "cua.ai",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Cua-Bench",
+    "url": "https://cua.ai/data"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Open-source computer-use agent infrastructure and virtual computer environments; catalog exposes computer-use environments/data and Cua-Bench.",
+  "acquiredBy": null,
+  "wsd": "cua",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "edotenv",
+  "name": "EdotEnv",
+  "site": "edotenv.com",
+  "domains": [
+   "Long horizon",
+   "ML",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Long-Horizon Planning",
+    "url": "https://edotenv.com/blog/long-horizon-planning"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "RL environments from financial market data for long-horizon research loops where agents hypothesize, experiment, verify and iterate.",
+  "acquiredBy": null,
+  "wsd": "edotenv",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "general-analysis",
+  "name": "General Analysis",
+  "site": "generalanalysis.com",
+  "domains": [
+   "Security",
+   "Alignment"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "MalwareBench",
+    "url": "https://malwarebench.generalanalysis.com/"
+   }
+  ],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "AI safety and security evaluations and red-teaming data; publishes MalwareBench. Team from Jane Street and DeepMind.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "general-reasoning",
+  "name": "General Reasoning",
+  "site": "gr.inc",
+  "domains": [
+   "Finance",
+   "Multi-domain"
+  ],
+  "location": "London",
+  "otherLocations": [
+   "SF"
+  ],
+  "benchmarks": [
+   {
+    "name": "OpenReward",
+    "url": "https://openreward.ai/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Long-horizon reasoning and RL environment research; OpenReward provides a large environment/task collection, alongside work such as KellyBench and BackSearch.",
+  "acquiredBy": null,
+  "wsd": "general-reasoning",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "markov",
+  "name": "Markov",
+  "site": "markovstudios.com",
+  "domains": [
+   "Computer use",
+   "Tool use",
+   "Multi-domain",
+   "Code",
+   "Browser",
+   "Games"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "CUA data",
+    "url": "https://www.markovstudios.com/workflow_samples"
+   },
+   {
+    "name": "AutoCAD-Bench",
+    "url": "https://www.markovstudios.com/research/autocad-bench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Computer-use datasets and environments with synchronized screen, mouse, keyboard and narration signals; CAD workflows and AutoCAD-Bench are major differentiators.",
+  "acquiredBy": null,
+  "wsd": "markov",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "metaphi",
+  "name": "Metaphi",
+  "site": "metaphi.ai",
+  "domains": [
+   "Code",
+   "Enterprise",
+   "Finance",
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [
+   {
+    "name": "CREW",
+    "url": "https://evals.metaphi.ai/crew/leaderboard"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Long-horizon engineering and enterprise environments, benchmarks and simulations; public work includes CREW and product lines such as SimHub/EnterpriseSWE/COBOL/Figma-related evaluations.",
+  "acquiredBy": null,
+  "wsd": "metaphi",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "normal",
+  "name": "Normal",
+  "site": "normal.ai",
+  "domains": [
+   "Hardware",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "CAD Arena",
+    "url": "https://normal.ai/research/cadarena"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks"
+  ],
+  "description": "Hardware/engineering-focused AI training and evaluation company; public detail on specific RL environment products is limited.",
+  "acquiredBy": null,
+  "wsd": "normal",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "pre-dev",
+  "name": "pre.dev",
+  "site": "pre.dev",
+  "domains": [
+   "Code",
+   "Long horizon"
+  ],
+  "location": "Delaware",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "TB3 results",
+    "url": "https://pre.dev/rl-tasks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Private-production-repository coding environments with multi-file, long-horizon tasks and continuous reward; publishes Terminal-Bench-related results.",
+  "acquiredBy": null,
+  "wsd": "pre-dev",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "refresh",
+  "name": "Refresh",
+  "site": "refresh.dev",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Multi-domain",
+   "Medical",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "BlenderBench",
+    "url": "https://refresh.dev/blog/blenderbench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Simulated software worlds for coding/computer-use agents, Terminal-Bench tasks, long-horizon MCP gyms and objective/rubric verifiers.",
+  "acquiredBy": null,
+  "wsd": "refresh",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "tacit-labs",
+  "name": "Tacit Labs",
+  "site": "tacitlabs.co",
+  "domains": [
+   "Science",
+   "Long horizon"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "LifeSciBench",
+    "url": "https://openai.com/index/introducing-life-sci-bench/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Applied AI + life-science evaluation lab; LifeSciBench evaluates long-horizon life-science work.",
+  "acquiredBy": null,
+  "wsd": "tacit-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "ulam",
+  "name": "Ulam",
+  "site": "ulam.ai",
+  "domains": [
+   "Math",
+   "Science",
+   "Code",
+   "Multi-domain"
+  ],
+  "location": "Warsaw",
+  "otherLocations": [
+   "London"
+  ],
+  "benchmarks": [
+   {
+    "name": "Math RL Tasks",
+    "url": "https://huggingface.co/datasets/ulamai/Math-RL-Tasks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Math/research training data and RL gyms; public verified research reasoning trajectories plus emerging autoresearch gyms.",
+  "acquiredBy": null,
+  "wsd": "ulam",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "vmax",
+  "name": "Vmax",
+  "site": "vmax.ai",
+  "domains": [
+   "ML",
+   "Code",
+   "Math"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [
+   {
+    "name": "unix-ctf",
+    "url": "https://vmax.ai/team/unix-ctf-procedural-environments-for-unix-competence-reinforcement-learning"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Automatically constructed/procedural RL environments for ML and systems competence; unix-ctf targets Unix skills and PROPEL explores task-generator RL.",
+  "acquiredBy": null,
+  "wsd": "vmax",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "uber-ai-solutions",
+  "name": "Uber AI Solutions",
+  "site": "uber.com",
+  "domains": [
+   "Audio",
+   "Robotics",
+   "Code",
+   "Enterprise",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Uber's AI data business, supplying audio and robotics training data through a global contributor network.",
+  "acquiredBy": null,
+  "wsd": "uber-ai-solutions",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "arcfront",
+  "name": "Arcfront",
+  "site": "arcfront.ai",
+  "domains": [
+   "Enterprise",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Bangalore"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "RL environments for enterprise software and coding workflows. Team from Scaler, Meta and Google.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "originator",
+  "name": "Originator",
+  "site": "originator.inc",
+  "domains": [
+   "Computer use",
+   "Code",
+   "Enterprise"
+  ],
+  "location": "London",
+  "otherLocations": [
+   "Paris"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Computer-use and coding RL environments / training data; public product detail is limited, so Adzzat should request environment samples directly.",
+  "acquiredBy": null,
+  "wsd": "originator",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "fleet",
+  "name": "Fleet",
+  "site": "fleetai.com",
+  "domains": [
+   "Multi-domain",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Builds simulated worlds / gym environments and real-world challenges for frontier agents across enterprise domains; public sample details remain limited.",
+  "acquiredBy": null,
+  "wsd": "fleet",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "parsewave",
+  "name": "Parsewave",
+  "site": "parsewave.ai",
+  "domains": [
+   "Long horizon",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Remote"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Long-horizon RL environments for agents that work through extended, multi-step tasks. Team from Meta and Red Hat.",
+  "acquiredBy": null,
+  "wsd": "parsewave",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "wirestock",
+  "name": "Wirestock",
+  "site": "wirestock.io",
+  "domains": [
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Creative-content data, sourcing licensed images and media from a community of creators for model training.",
+  "acquiredBy": null,
+  "wsd": "wirestock",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "huzzle-labs",
+  "name": "Huzzle Labs",
+  "site": "labs.huzzle.com",
+  "domains": [
+   "Long horizon",
+   "Code",
+   "Computer use",
+   "Enterprise"
+  ],
+  "location": "London",
+  "otherLocations": [
+   "Berlin",
+   "SF"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Long-horizon coding and computer-use RL environments; has used its own environments to train/evaluate h-1 computer-use work.",
+  "acquiredBy": null,
+  "wsd": "huzzle-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "verita-ai",
+  "name": "Verita AI",
+  "site": "verita-ai.com",
+  "domains": [
+   "Creative",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Vancouver"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert-network and talent-operations provider for frontier AI; explicitly supports annotation programs and RL-environment construction with senior domain experts.",
+  "acquiredBy": null,
+  "wsd": "verita-ai",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "arimlabs",
+  "name": "ARIMLABS",
+  "site": "arimlabs.ai",
+  "domains": [
+   "Security",
+   "Long horizon",
+   "Multi-domain",
+   "Code"
+  ],
+  "location": "Warsaw",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Simulation"
+  ],
+  "description": "Production-fidelity, long-horizon RLVR environments for cyber, SRE, compilation and STEM-oriented tasks.",
+  "acquiredBy": null,
+  "wsd": "arimlabs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "chakra-labs",
+  "name": "Chakra Labs",
+  "site": "chakra.dev",
+  "domains": [
+   "Computer use",
+   "Tool use",
+   "Enterprise",
+   "Finance",
+   "Legal",
+   "Security"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Deterministic, pixel-level computer-use environments and trajectory data, with clones of common productivity/design apps and benchmark work such as MAGI.",
+  "acquiredBy": null,
+  "wsd": "chakra-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "dmodel",
+  "name": "dmodel",
+  "site": "dmodel.ai",
+  "domains": [
+   "ML",
+   "Alignment",
+   "Science",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Interpretability/alignment research environments and open-ended ML research tasks for training/evaluating models.",
+  "acquiredBy": null,
+  "wsd": "dmodel",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "hud",
+  "name": "HUD",
+  "site": "hud.ai",
+  "domains": [
+   "Long horizon",
+   "Code",
+   "Multi-domain",
+   "Computer use",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Singapore"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data",
+   "RL infrastructure"
+  ],
+  "description": "Platform/infrastructure for building and running RL environments with containerized software tools, tasks and rewards; public evaluation work includes OSWorld/Sheet-style benchmarks.",
+  "acquiredBy": null,
+  "wsd": "hud",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "idler",
+  "name": "Idler",
+  "site": "idler.ai",
+  "domains": [
+   "Code",
+   "Multi-domain",
+   "Enterprise",
+   "Legal",
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Coding-focused RL environments and training data for frontier coding agents.",
+  "acquiredBy": null,
+  "wsd": "idler",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "incalmo",
+  "name": "Incalmo",
+  "site": "incalmo.ai",
+  "domains": [
+   "Security"
+  ],
+  "location": "San Mateo",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Autonomous cybersecurity / security-agent environments and evaluation work.",
+  "acquiredBy": null,
+  "wsd": "incalmo",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "preference-model",
+  "name": "Preference Model",
+  "site": "preferencemodel.com",
+  "domains": [
+   "ML",
+   "Code",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Toronto",
+   "Seattle"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data"
+  ],
+  "description": "RL environments for ML research engineering, emphasizing realistic tasks, robust reward design and real-world complexity.",
+  "acquiredBy": null,
+  "wsd": "preference-model",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "symbal",
+  "name": "Symbal",
+  "site": "symbal.ai",
+  "domains": [
+   "Code",
+   "Enterprise",
+   "Multi-domain",
+   "Science",
+   "Math",
+   "Finance",
+   "Medical",
+   "Legal",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "RL environments for coding and enterprise workflows. Team from Meta AI, General Catalyst and Deeptune.",
+  "acquiredBy": null,
+  "wsd": "symbal",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "taste-labs",
+  "name": "Taste Labs",
+  "site": "tastelabs.com",
+  "domains": [
+   "Creative"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Post-training data, RL environments and evaluations for design/taste-heavy work.",
+  "acquiredBy": null,
+  "wsd": "taste-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "align-ai",
+  "name": "Align AI",
+  "site": "alignai.co",
+  "domains": [
+   "Enterprise",
+   "Code",
+   "Finance",
+   "Legal",
+   "Medical"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Enterprise and coding environments for training and evaluating agents. Team from Meta, Apple and Cornell.",
+  "acquiredBy": null,
+  "wsd": "align-ai",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "andromede",
+  "name": "Andromede",
+  "site": "andromede.ai",
+  "domains": [
+   "Long horizon"
+  ],
+  "location": "Lausanne",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Programmatic generation of long-horizon RL environments, tasks and verifiers from real-world data; currently positioned as private beta.",
+  "acquiredBy": null,
+  "wsd": "andromede",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "anthromind",
+  "name": "Anthromind",
+  "site": "anthromind.com",
+  "domains": [
+   "Medical",
+   "Long horizon",
+   "Multi-domain",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Domain-expert data, evaluation and finetuning infrastructure with medical/long-horizon emphasis and scalable oversight.",
+  "acquiredBy": null,
+  "wsd": "anthromind",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "coset-labs",
+  "name": "Coset Labs",
+  "site": "cosethq.com",
+  "domains": [
+   "Enterprise",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "RL environments for enterprise and finance work. Team from Mercor, Meta and YC.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "diffuse-labs",
+  "name": "Diffuse Labs",
+  "site": "diffuselabs.ai",
+  "domains": [
+   "ML",
+   "Long horizon",
+   "Code",
+   "Enterprise"
+  ],
+  "location": "Palo Alto",
+  "otherLocations": [
+   "SF"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "RL environments used by frontier labs; builds task-generation, containerization and grading pipelines and measures reward hacking / task difficulty across domains.",
+  "acquiredBy": null,
+  "wsd": "diffuse-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "dissei",
+  "name": "Dissei",
+  "site": "dissei.ai",
+  "domains": [
+   "Finance"
+  ],
+  "location": "London",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Finance RL data lab delivering environments, benchmarks, evals and datasets into customer perimeters; focuses on institutional financial judgment.",
+  "acquiredBy": null,
+  "wsd": "dissei",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "dlr",
+  "name": "DLR",
+  "site": "dlr.inc",
+  "domains": [
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Coding environments and data for software-engineering agents. Team from DeepMind, Mechanize and Stanford.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "exabite",
+  "name": "Exabite",
+  "site": "exabite.ai",
+  "domains": [
+   "Code",
+   "Science",
+   "Math",
+   "Enterprise"
+  ],
+  "location": "Remote",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data"
+  ],
+  "description": "Pre-training and post-training data provider with large off-the-shelf catalog, web-scale data sourcing, RL/eval data and novel datasets.",
+  "acquiredBy": null,
+  "wsd": "exabite",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "good-start-labs",
+  "name": "Good Start Labs",
+  "site": "goodstartlabs.com",
+  "domains": [
+   "Games",
+   "Long horizon"
+  ],
+  "location": "Brooklyn",
+  "otherLocations": [
+   "NYC",
+   "Toronto"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Game-based RL/evaluation environments; public work includes a Diplomacy harness/environment and studies of training transfer to real-world skills.",
+  "acquiredBy": null,
+  "wsd": "good-start-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "hillclimb",
+  "name": "Hillclimb",
+  "site": "hillclimb.com",
+  "domains": [
+   "Math"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Training data for recursive self-improvement and AI-research-scientist agents, with a math/research orientation.",
+  "acquiredBy": null,
+  "wsd": "hillclimb",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "ionic",
+  "name": "Ionic",
+  "site": "ionic.inc",
+  "domains": [
+   "Finance",
+   "Legal"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Finance and legal environments for professional-grade agent tasks. Team from Mercor, Scale AI and Citadel.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "ooak-data",
+  "name": "Ooak Data",
+  "site": "ooakdata.com",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "Paris",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Turns real company data into anonymized digital twins and RL environments with expert-level, multi-step enterprise tasks.",
+  "acquiredBy": null,
+  "wsd": "ooak-data",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "phinity",
+  "name": "Phinity",
+  "site": "phinity.ai",
+  "domains": [
+   "Chip design",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Palo Alto"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data",
+   "RL infrastructure"
+  ],
+  "description": "Autonomous chip-design / tapeout infrastructure; relevant as a specialized chip-design environment category.",
+  "acquiredBy": null,
+  "wsd": "phinity",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "plato",
+  "name": "Plato",
+  "site": "plato.so",
+  "domains": [
+   "Browser",
+   "Enterprise",
+   "Multi-domain",
+   "Computer use"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Transforms real-world data into simulated enterprise/browser environments, including API/workflow simulators such as GitHub, Jira and Stripe.",
+  "acquiredBy": null,
+  "wsd": "plato",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "rise-data-labs",
+  "name": "Rise Data Labs",
+  "site": "risedatalabs.com",
+  "domains": [
+   "Enterprise",
+   "Multi-domain"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Training data and environments for enterprise workflows. Team from Wharton.",
+  "acquiredBy": null,
+  "wsd": "rise-data-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "san-francisco-data",
+  "name": "San Francisco Data",
+  "site": "sfdata.com",
+  "domains": [
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Coding data and environments for software agents. Team from Mercor and Etched.",
+  "acquiredBy": null,
+  "wsd": "san-francisco-data",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "theta",
+  "name": "Theta",
+  "site": "thetasoftware.com",
+  "domains": [
+   "Enterprise",
+   "Multi-domain",
+   "Computer use",
+   "Browser",
+   "Finance",
+   "Medical",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Enterprise agent simulation environments derived from real workspaces and workflows.",
+  "acquiredBy": null,
+  "wsd": "theta",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "third-moment",
+  "name": "Third Moment",
+  "site": "thirdmomentresearch.com",
+  "domains": [
+   "Code",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Coding and quantitative-finance environments for agents. Team from HRT, Optiver and Hebbia.",
+  "acquiredBy": null,
+  "wsd": null,
+  "sources": [
+   "pavlov"
+  ]
+ },
+ {
+  "id": "trajectory-labs",
+  "name": "Trajectory Labs",
+  "site": "trajectorylabs.com",
+  "domains": [
+   "Alignment",
+   "Multi-domain",
+   "Security"
+  ],
+  "location": "Berkeley",
+  "otherLocations": [
+   "Toronto"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "AI safety evaluations, red teaming and RL environments for frontier labs, with emphasis on realistic tasks and safety-relevant behavior.",
+  "acquiredBy": null,
+  "wsd": "trajectory-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "vetto-ai",
+  "name": "Vetto AI",
+  "site": "vetto.ai",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Multi-domain",
+   "Science",
+   "Medical",
+   "Legal",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "São Paulo",
+   "London"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Global expert/data ecosystem providing research, post-training, evals, benchmarks and specialized training data for frontier labs; also moving into private enterprise evaluation.",
+  "acquiredBy": null,
+  "wsd": "vetto-ai",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "microagi",
+  "name": "microagi",
+  "site": "microagi.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Munich",
+  "otherLocations": [
+   "Zurich",
+   "London",
+   "NYC"
+  ],
+  "benchmarks": [
+   {
+    "name": "EgoVerse",
+    "url": "https://egoverse.ai/"
+   }
+  ],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Robotics training data; shares the EgoVerse sample. Team from Red Bull Racing, Mercedes F1 and the Alan Turing Institute.",
+  "acquiredBy": null,
+  "wsd": "microagi",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "encord",
+  "name": "Encord",
+  "site": "encord.com",
+  "domains": [
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "London"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Data platform for curating and annotating multimodal and robotics datasets used to train physical AI.",
+  "acquiredBy": null,
+  "wsd": "encord",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "miso-motion",
+  "name": "Miso Motion",
+  "site": "misomotion.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Seoul",
+  "otherLocations": [
+   "SF"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Robotics training data, with teams in Seoul and SF. Team from Delivery Hero and YC.",
+  "acquiredBy": null,
+  "wsd": "miso-motion",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "human-archive",
+  "name": "Human Archive",
+  "site": "humanarchive.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Bengaluru"
+  ],
+  "benchmarks": [
+   {
+    "name": "Ego500",
+    "url": "https://ego500.humanarchive.ai"
+   }
+  ],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Robotics training data; shares its Ego500 egocentric sample. Team from Stanford, UC Berkeley and UPenn GRASP.",
+  "acquiredBy": null,
+  "wsd": "human-archive",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "mecka",
+  "name": "Mecka",
+  "site": "mecka.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Toronto",
+  "otherLocations": [
+   "NYC",
+   "Shenzhen"
+  ],
+  "benchmarks": [
+   {
+    "name": "EgoVerse Explorer",
+    "url": "https://partners.mecka.ai/egoverse"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Robotics training data; shares samples through EgoVerse Explorer. Team from Coinbase, Google and Microsoft.",
+  "acquiredBy": null,
+  "wsd": "mecka",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "midcentury",
+  "name": "Midcentury",
+  "site": "midcentury.xyz",
+  "domains": [
+   "Robotics",
+   "Games"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "NYC"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Human data",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Robotics training data. Team from Stanford, DeepMind and YC.",
+  "acquiredBy": null,
+  "wsd": "midcentury",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "pixelstwo",
+  "name": "Pixelstwo",
+  "site": "pixelstwo.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Shenzhen",
+   "Beijing"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Robotics training data, with teams in SF, Shenzhen and Beijing. Team from CMU AI.",
+  "acquiredBy": null,
+  "wsd": "pixelstwo",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "xdof",
+  "name": "XDOF",
+  "site": "xdof.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "San Mateo",
+  "otherLocations": [
+   "Jakarta"
+  ],
+  "benchmarks": [
+   {
+    "name": "ABC-130K",
+    "url": "https://abc.bot/"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Robotics training data; publishes the ABC-130K dataset. Team from Covariant, Tesla and Meta.",
+  "acquiredBy": null,
+  "wsd": "xdof",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "build-ai",
+  "name": "Build AI",
+  "site": "build.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Bangalore"
+  ],
+  "benchmarks": [
+   {
+    "name": "Egocentric-100K",
+    "url": "https://huggingface.co/datasets/builddotai/Egocentric-100K"
+   }
+  ],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Robotics training data; released Egocentric-100K, a large egocentric video dataset. Team from Columbia, Wharton and Georgia Tech.",
+  "acquiredBy": null,
+  "wsd": "build-ai",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "humyn-labs",
+  "name": "Humyn Labs",
+  "site": "humynlabs.ai",
+  "domains": [
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Bangalore"
+  ],
+  "benchmarks": [
+   {
+    "name": "Samples",
+    "url": "https://humynlabs.ai/curated-ego"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Robotics training data with curated egocentric samples. Team from Microsoft, BCG and IIT Bombay.",
+  "acquiredBy": null,
+  "wsd": "humyn-labs",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "sieve",
+  "name": "Sieve",
+  "site": "sieve.ai",
+  "domains": [
+   "Robotics",
+   "Multimodal",
+   "Creative",
+   "Computer use",
+   "Games",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Multimodal and robotics training data. Team from MIT, NVIDIA and Zoox.",
+  "acquiredBy": null,
+  "wsd": "sieve",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "claru",
+  "name": "Claru",
+  "site": "claru.ai",
+  "domains": [
+   "Robotics",
+   "Games",
+   "Creative",
+   "Multi-domain",
+   "Code",
+   "Legal",
+   "Medical",
+   "Math",
+   "Science",
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Robotics training data. Team from Moonvalley and Reka.",
+  "acquiredBy": null,
+  "wsd": "claru",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "datoric",
+  "name": "Datoric",
+  "site": "datoric.com",
+  "domains": [
+   "Robotics",
+   "Computer use",
+   "Browser",
+   "Enterprise",
+   "Games",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Robotics training data. Team from UChicago, NYU's Center for Data Science and YC.",
+  "acquiredBy": null,
+  "wsd": "datoric",
+  "sources": [
+   "pavlov",
+   "wsd"
+  ]
+ },
+ {
+  "id": "apex-data-sciences",
+  "name": "Apex Data Sciences",
+  "site": "apexdatasciences.ai",
+  "domains": [
+   "Code",
+   "Legal",
+   "Medical",
+   "Finance",
+   "Science",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "Herndon",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "The AI division of Apex CoVantage: expert RLHF and SFT data, expert-built benchmarks, and image, video and lidar annotation.",
+  "acquiredBy": null,
+  "wsd": "apex-data-sciences",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "appen",
+  "name": "Appen",
+  "site": "appen.com",
+  "domains": [
+   "Multi-domain",
+   "Medical",
+   "Legal",
+   "Science",
+   "Finance",
+   "Code",
+   "Browser",
+   "Security",
+   "Enterprise"
+  ],
+  "location": "Kirkland",
+  "otherLocations": [
+   "Sydney"
+  ],
+  "benchmarks": [
+   {
+    "name": "Appen Security Benchmark",
+    "url": "https://www.appen.com/research/appens-security-benchmark"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "One of the longest-running training-data vendors: human-produced data, annotation, expert feedback, RL environments and model evaluations.",
+  "acquiredBy": null,
+  "wsd": "appen",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "applied-intuition",
+  "name": "Applied Intuition",
+  "site": "appliedintuition.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Sunnyvale",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data",
+   "Simulation",
+   "RL infrastructure"
+  ],
+  "description": "Simulation, data and autonomy software for automakers, defense and other teams building intelligent machines.",
+  "acquiredBy": null,
+  "wsd": "applied-intuition",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "centific",
+  "name": "Centific",
+  "site": "centific.com",
+  "domains": [
+   "Multi-domain",
+   "Finance",
+   "Medical",
+   "Enterprise",
+   "Legal",
+   "Robotics"
+  ],
+  "location": "Redmond",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "PRISM Evaluation Suite",
+    "url": "https://www.centific.com/benchmark/ai-safety"
+   },
+   {
+    "name": "V2V-Bench",
+    "url": "https://arxiv.org/abs/2606.05665"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Multimodal training data, human annotation, model evaluations and simulated enterprise RL environments for labs and enterprise AI teams.",
+  "acquiredBy": null,
+  "wsd": "centific",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "cloudfactory",
+  "name": "CloudFactory",
+  "site": "cloudfactory.com",
+  "domains": [
+   "Multi-domain",
+   "Medical"
+  ],
+  "location": "Reading",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Managed workforce plus platform for collecting and annotating data, preparing fine-tuning sets, and providing human feedback and evaluation.",
+  "acquiredBy": null,
+  "wsd": "cloudfactory",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "glg",
+  "name": "GLG",
+  "site": "frontier.glg.com",
+  "domains": [
+   "Medical",
+   "Legal",
+   "Finance",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "The expert network's Frontier practice recruits credentialed professionals to design evaluations and write data for frontier labs.",
+  "acquiredBy": null,
+  "wsd": "glg",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "imerit",
+  "name": "iMerit",
+  "site": "imerit.ai",
+  "domains": [
+   "Multi-domain",
+   "Medical"
+  ],
+  "location": "San Jose",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert-led annotation, training-data creation, human feedback and evaluation, alongside its Ango Hub workflow software.",
+  "acquiredBy": "EXL",
+  "wsd": "imerit",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "innodata",
+  "name": "Innodata",
+  "site": "innodata.com",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Browser",
+   "Enterprise",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Science",
+   "Math",
+   "Security",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "Ridgefield Park, NJ",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "LLM Safety Benchmark",
+    "url": "https://github.com/innodatalabs/innodata-llm-safety"
+   },
+   {
+    "name": "Cultural Alignment Benchmark",
+    "url": "https://innodata.com/benchmarks/cultural-alignment/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Training data, human feedback, annotation, RL environments, evaluations and red-teaming for teams building models and agents.",
+  "acquiredBy": null,
+  "wsd": "innodata",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sama",
+  "name": "Sama",
+  "site": "sama.com",
+  "domains": [
+   "Multi-domain",
+   "Robotics",
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Human-in-the-loop annotation, validation, evaluation and training data for computer-vision and generative AI teams.",
+  "acquiredBy": null,
+  "wsd": "sama",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "taskus",
+  "name": "TaskUs",
+  "site": "taskus.com",
+  "domains": [
+   "Robotics",
+   "Medical",
+   "Enterprise",
+   "Multi-domain"
+  ],
+  "location": "New Braunfels",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Outsourced AI data operations: collection and labelling, expert feedback, evaluations, red-teaming and robotics data.",
+  "acquiredBy": null,
+  "wsd": "taskus",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "telus-digital",
+  "name": "TELUS Digital",
+  "site": "telusdigital.com",
+  "domains": [
+   "Code",
+   "Enterprise",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Math",
+   "Robotics",
+   "Science",
+   "Security",
+   "Multi-domain"
+  ],
+  "location": "Vancouver",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Certainty Robustness Benchmark",
+    "url": "https://huggingface.co/datasets/Reza-Telus/certainty-robustness-llm-evaluation"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert training data, annotation, agentic RL environments, red-teaming and evaluations, plus physical-AI data collection.",
+  "acquiredBy": "TELUS",
+  "wsd": "telus-digital",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "alice",
+  "name": "Alice",
+  "site": "alice.io",
+  "domains": [
+   "Security",
+   "Computer use",
+   "Browser",
+   "Code",
+   "Enterprise"
+  ],
+  "location": "NYC",
+  "otherLocations": [
+   "Tel Aviv"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Formerly ActiveFence. Safety and security datasets, agentic RL environments and expert red-teaming for foundation-model labs.",
+  "acquiredBy": null,
+  "wsd": "alice",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "bugcrowd",
+  "name": "Bugcrowd",
+  "site": "bugcrowd.com",
+  "domains": [
+   "Security"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "ExploitBench",
+    "url": "https://github.com/exploitbench/exploitbench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "The crowdsourced security-testing company also supplies cyber training environments and an exploitation benchmark to AI developers.",
+  "acquiredBy": null,
+  "wsd": "bugcrowd",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "dataocean-ai",
+  "name": "DataOcean AI",
+  "site": "dataoceanai.com",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Finance",
+   "Medical",
+   "Legal"
+  ],
+  "location": "Spokane",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Off-the-shelf datasets plus custom collection, labelling and evaluation for LLM, speech, vision and autonomous-driving teams.",
+  "acquiredBy": null,
+  "wsd": "dataocean-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "defined-ai",
+  "name": "Defined.ai",
+  "site": "defined.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Seattle",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Marketplace of licensed multilingual datasets, plus custom collection, annotation, evaluation and fine-tuning services.",
+  "acquiredBy": null,
+  "wsd": "defined-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "e2f",
+  "name": "e2f",
+  "site": "e2f.com",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Los Altos",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation",
+   "RL infrastructure"
+  ],
+  "description": "Now trading as TrustScale. Custom datasets, expert annotation, evaluation and RL feedback across 200 languages via its ArgusRL platform.",
+  "acquiredBy": null,
+  "wsd": "e2f",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "g2i",
+  "name": "G2i",
+  "site": "g2i.ai",
+  "domains": [
+   "Code",
+   "Security",
+   "Enterprise"
+  ],
+  "location": "Miami",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Coding post-training data (RL environments, evals, preference and SFT data) through managed projects or engineers placed with lab teams.",
+  "acquiredBy": null,
+  "wsd": "g2i",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "invisible-technologies",
+  "name": "Invisible Technologies",
+  "site": "invisibletech.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Finance",
+   "Legal",
+   "Enterprise"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "GDPval+",
+    "url": "https://invisibletech.ai/data-lab/data"
+   },
+   {
+    "name": "JobBench+",
+    "url": "https://invisibletech.ai/data-lab/data"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert-created training data, fine-tuning, evaluations and custom RL environments for labs, plus AI implementation for enterprises.",
+  "acquiredBy": null,
+  "wsd": "invisible-technologies",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "labelbox",
+  "name": "Labelbox",
+  "site": "labelbox.com",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Computer use",
+   "Security",
+   "Enterprise",
+   "Science",
+   "Robotics",
+   "Finance",
+   "Legal"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation",
+   "RL infrastructure"
+  ],
+  "description": "Simulated RL environments, expert preference and training data, and evaluation services for frontier labs, plus software for enterprise agents.",
+  "acquiredBy": null,
+  "wsd": "labelbox",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "lightwheel",
+  "name": "Lightwheel",
+  "site": "lightwheel.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Santa Clara",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "LW-BenchHub",
+    "url": "https://github.com/LightwheelAI/LW-BenchHub"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Simulation",
+   "RL infrastructure"
+  ],
+  "description": "Physics-accurate simulation assets and environments, synthetic and human demonstration data, and evaluation tools for robotics.",
+  "acquiredBy": null,
+  "wsd": "lightwheel",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "lxt",
+  "name": "LXT",
+  "site": "lxt.ai",
+  "domains": [
+   "Multi-domain",
+   "Legal",
+   "Finance",
+   "Medical",
+   "Robotics"
+  ],
+  "location": "Mississauga",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Custom and off-the-shelf training data, human annotation, evaluation and RLHF across text, speech, images and video.",
+  "acquiredBy": null,
+  "wsd": "lxt",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "superannotate",
+  "name": "SuperAnnotate",
+  "site": "superannotate.com",
+  "domains": [
+   "Multi-domain",
+   "Medical",
+   "Legal",
+   "Science",
+   "Code",
+   "Browser",
+   "Computer use",
+   "Robotics",
+   "Math",
+   "Enterprise",
+   "Finance"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Data software and managed expert services for annotation, training data, model and agent evaluation, and RL environments.",
+  "acquiredBy": null,
+  "wsd": "superannotate",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "alterra-labs",
+  "name": "Alterra Labs",
+  "site": "alterralabs.com",
+  "domains": [
+   "Medical",
+   "Science"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Simulated healthcare software, from EHRs and imaging systems to payer portals, plus scientific research tasks for training and testing agents.",
+  "acquiredBy": null,
+  "wsd": "alterra-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "arena",
+  "name": "Arena",
+  "site": "arena.ai",
+  "domains": [
+   "Code",
+   "Legal",
+   "Medical",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Arena-Hard-Auto",
+    "url": "https://github.com/lmarena/arena-hard-auto"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Model evaluations built on crowdsourced human preference votes, sold to labs and enterprises with analytics and feedback samples.",
+  "acquiredBy": null,
+  "wsd": "arena",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "cntxt-ai",
+  "name": "CNTXT AI",
+  "site": "cntxt.tech",
+  "domains": [
+   "Robotics",
+   "Code",
+   "Finance",
+   "Medical",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "Abu Dhabi",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Sources, labels and evaluates data for labs, hyperscalers and robotics teams, including Arabic speech and first-person video of real work.",
+  "acquiredBy": null,
+  "wsd": "cntxt-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "deccan-ai",
+  "name": "Deccan AI",
+  "site": "deccan.ai",
+  "domains": [
+   "Multi-domain",
+   "Code",
+   "Enterprise",
+   "Computer use",
+   "Browser"
+  ],
+  "location": "Mountain View",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "DRA Benchmark",
+    "url": "https://huggingface.co/datasets/deccan-ai/dra-bench"
+   },
+   {
+    "name": "VoxClash Leaderboard",
+    "url": "https://www.deccan.ai/voxclash-tts-leaderboard"
+   },
+   {
+    "name": "CaptionBench",
+    "url": "https://www.deccan.ai/research/introducing-caption-bench-video-captioning-benchmark"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert post-training datasets, human feedback, RL environments and evaluations for AI labs and developers.",
+  "acquiredBy": null,
+  "wsd": "deccan-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "gray-swan-ai",
+  "name": "Gray Swan AI",
+  "site": "grayswan.ai",
+  "domains": [
+   "Security"
+  ],
+  "location": "Pittsburgh",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "IPI Arena",
+    "url": "https://github.com/GraySwanAI/ipi_arena_os"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks"
+  ],
+  "description": "AI security for labs and enterprises: adversarial testing before release, and runtime filtering and monitoring after it.",
+  "acquiredBy": null,
+  "wsd": "gray-swan-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "mode",
+  "name": "Mode",
+  "site": "data.mode.inc",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "Chicago",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Buys copies of companies' operating records, strips sensitive data and resells the prepared sets for AI research and training.",
+  "acquiredBy": null,
+  "wsd": "mode",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "newtonx",
+  "name": "NewtonX",
+  "site": "newtonx.com",
+  "domains": [
+   "Finance",
+   "Legal",
+   "Medical",
+   "Multi-domain"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Recruits and verifies finance, tech, healthcare and legal professionals to run evaluations and produce post-training data.",
+  "acquiredBy": null,
+  "wsd": "newtonx",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "protege",
+  "name": "Protege",
+  "site": "withprotege.ai",
+  "domains": [
+   "Medical",
+   "Creative",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Disease Odyssey",
+    "url": "https://withprotege.ai/articles/blog/disease-odyssey-pre-diagnostic-reasoning"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Licenses and de-identifies data from hundreds of partner organisations, from health records to video and audio.",
+  "acquiredBy": null,
+  "wsd": "protege",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sepal-ai",
+  "name": "Sepal AI",
+  "site": "sepalai.com",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Cell and Molecular Biology Benchmark",
+    "url": "https://www.ycombinator.com/companies/sepal-ai"
+   },
+   {
+    "name": "Finance Q&A + SQL Eval",
+    "url": "https://www.ycombinator.com/companies/sepal-ai"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Expert training and evaluation data, benchmarks and RL environments for specialised tasks.",
+  "acquiredBy": "Mercor",
+  "wsd": "sepal-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "ai-astrolabe",
+  "name": "AI Astrolabe",
+  "site": "aiastrolabe.com",
+  "domains": [
+   "Multi-domain",
+   "Security"
+  ],
+  "location": "Kingston, NY",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Human-written datasets, evaluations and red-teaming for Arabic dialects and other low-resource languages, across text, speech and images.",
+  "acquiredBy": null,
+  "wsd": "ai-astrolabe",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "andon-labs",
+  "name": "Andon Labs",
+  "site": "andonlabs.com",
+  "domains": [
+   "Multi-domain",
+   "Computer use",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Vending-Bench",
+    "url": "https://andonlabs.com/evals/vending-bench"
+   },
+   {
+    "name": "Vending-Bench 2",
+    "url": "https://andonlabs.com/evals/vending-bench-2"
+   },
+   {
+    "name": "Vending-Bench Arena",
+    "url": "https://andonlabs.com/evals/vending-bench-arena"
+   },
+   {
+    "name": "Butter-Bench",
+    "url": "https://andonlabs.com/evals/butter-bench"
+   },
+   {
+    "name": "Blueprint-Bench",
+    "url": "https://andonlabs.com/evals/blueprint-bench"
+   },
+   {
+    "name": "Blueprint-Bench 2",
+    "url": "https://andonlabs.com/evals/blueprint-bench-2"
+   },
+   {
+    "name": "Drone-Bench",
+    "url": "https://andonlabs.com/evals/drone-bench"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Simulation"
+  ],
+  "description": "Custom evals that put AI agents to work in simulations and real deployments, from running a vending business to robotics and computer use.",
+  "acquiredBy": null,
+  "wsd": "andon-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "centaur-ai",
+  "name": "Centaur AI",
+  "site": "centaur.ai",
+  "domains": [
+   "Medical",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "Boston",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "CLEAR-Bench",
+    "url": "https://centaur.ai/post/where-llms-fall-short-on-handling-health-questions-safely"
+   },
+   {
+    "name": "Calorie Estimation Benchmark",
+    "url": "https://centaur.ai/post/calorie-estimation-benchmark"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Labels medical and other data through scored contests between annotators, specialists and models; also licenses datasets and runs evals.",
+  "acquiredBy": null,
+  "wsd": "centaur-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "curiosity-stream",
+  "name": "Curiosity Stream",
+  "site": "curiositystream.com",
+  "domains": [
+   "Code",
+   "Creative",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "Silver Spring",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "The streaming company licenses video, audio and code datasets to AI developers, drawn from its own catalogue and partners.",
+  "acquiredBy": null,
+  "wsd": "curiosity-stream",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "dataloop",
+  "name": "Dataloop",
+  "site": "dataloop.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Herzliya",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "AI data-development platform with on-demand annotation services for organising, labelling and quality-checking multimodal data.",
+  "acquiredBy": "Dell Technologies",
+  "wsd": "dataloop",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "david-ai",
+  "name": "David AI",
+  "site": "withdavid.ai",
+  "domains": [],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Designs, records, annotates and licenses human audio datasets, and evaluates speech models for recognition, translation and synthesis.",
+  "acquiredBy": null,
+  "wsd": "david-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "deeptune",
+  "name": "Deeptune",
+  "site": "deeptune.com",
+  "domains": [
+   "Multi-domain",
+   "Enterprise"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "RL infrastructure"
+  ],
+  "description": "Simulated workplace-software environments, with tasks and infrastructure, for training agents on multi-step digital work.",
+  "acquiredBy": "Mercor",
+  "wsd": "deeptune",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "foundry-ai",
+  "name": "Foundry AI",
+  "site": "foundryhq.ai",
+  "domains": [
+   "Code"
+  ],
+  "location": "Bengaluru",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SWE-PRBench",
+    "url": "https://huggingface.co/datasets/foundry-ai/swe-prbench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert-reviewed coding and technical-workflow data, RL-ready task suites, private evaluations and regression tests.",
+  "acquiredBy": null,
+  "wsd": "foundry-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "gradient-health",
+  "name": "Gradient Health",
+  "site": "gradienthealth.io",
+  "domains": [
+   "Medical"
+  ],
+  "location": "Durham",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "De-identified medical imaging and multimodal clinical datasets for training, validating and certifying healthcare models.",
+  "acquiredBy": null,
+  "wsd": "gradient-health",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "luel",
+  "name": "Luel",
+  "site": "luel.ai",
+  "domains": [
+   "Multi-domain",
+   "Computer use",
+   "Medical",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Ready-made multimodal datasets and custom collection campaigns run with paid contributors: audio, video, speech, sensor and computer-use data.",
+  "acquiredBy": null,
+  "wsd": "luel",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "maxinsights",
+  "name": "Maxinsights",
+  "site": "maxinsights.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Santa Clara",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Collects and annotates egocentric video and human-motion data for robotics and physical-AI teams.",
+  "acquiredBy": null,
+  "wsd": "maxinsights",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "mind-lab",
+  "name": "Mind Lab",
+  "site": "macaron.im",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Singapore",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "A2UI-Bench",
+    "url": "https://macaron.im/mindlab/research/macaron-a2ui-generative-ui-personal-agent"
+   },
+   {
+    "name": "LivingBench",
+    "url": "https://macaron.im/mindlab/research/macaron-v1-preview"
+   },
+   {
+    "name": "VitaBench",
+    "url": "https://macaron.im/mindlab/research/macaron-v1-preview"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Custom benchmarks, task environments, data and post-training for pharma, finance, public-sector and gaming companies.",
+  "acquiredBy": null,
+  "wsd": "mind-lab",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "moonlake-ai",
+  "name": "Moonlake AI",
+  "site": "moonlakeai.com",
+  "domains": [
+   "Robotics",
+   "Computer use",
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "World-model and simulation tools that turn real-world inputs or text into simulation-ready 3D environments.",
+  "acquiredBy": null,
+  "wsd": "moonlake-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "perle-ai",
+  "name": "Perle AI",
+  "site": "perle.ai",
+  "domains": [
+   "Multi-domain",
+   "Medical",
+   "Legal",
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Code-Switching ASR Benchmark",
+    "url": "https://huggingface.co/datasets/Perle-ai/ASR_Code_Switch"
+   },
+   {
+    "name": "Arabic Cultural & Sociolinguistic Eval",
+    "url": "https://www.perle.ai/benchmark/rle/"
+   },
+   {
+    "name": "Saudi Dialect & Cultural Competence",
+    "url": "https://www.perle.ai/benchmark/rle-saudi/"
+   },
+   {
+    "name": "Sound Source Identification",
+    "url": "https://www.perle.ai/benchmark/sc/"
+   },
+   {
+    "name": "Hard Compositional Text-to-Image",
+    "url": "https://www.perle.ai/benchmark/t2i/"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Specialist-generated multimodal data, annotation, RLHF and evaluations through expert-led programmes.",
+  "acquiredBy": null,
+  "wsd": "perle-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "prime-intellect",
+  "name": "Prime Intellect",
+  "site": "primeintellect.ai",
+  "domains": [
+   "Multi-domain",
+   "Math",
+   "Code",
+   "Games"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "An open stack for RL environments, evals, hosted training, inference, sandboxes and GPU compute.",
+  "acquiredBy": null,
+  "wsd": "prime-intellect",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "replay",
+  "name": "Replay",
+  "site": "replay.ai",
+  "domains": [
+   "Enterprise",
+   "Code"
+  ],
+  "location": "Brooklyn",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Pays companies for their work history (code, docs, tickets, CRM and finance records), cleans it and licenses it to labs.",
+  "acquiredBy": null,
+  "wsd": "replay",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "runloop",
+  "name": "Runloop",
+  "site": "runloop.ai",
+  "domains": [
+   "Code",
+   "Browser",
+   "Computer use"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Isolated dev sandboxes, orchestration and benchmarking tools for building, scoring and training coding agents.",
+  "acquiredBy": null,
+  "wsd": "runloop",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sapien",
+  "name": "Sapien",
+  "site": "sapien.io",
+  "domains": [
+   "Multi-domain",
+   "Robotics"
+  ],
+  "location": "Toronto",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Human-created and expert-reviewed training data: annotation, collection, curated datasets and quality checks on model output.",
+  "acquiredBy": null,
+  "wsd": "sapien",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "simpleclosure",
+  "name": "SimpleClosure",
+  "site": "simpleclosure.com",
+  "domains": [
+   "Code",
+   "Enterprise"
+  ],
+  "location": "Santa Monica",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Its AssetHub connects startups with AI buyers who want to license or acquire their source code and workspace data.",
+  "acquiredBy": null,
+  "wsd": "simpleclosure",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "troveo-ai",
+  "name": "Troveo AI",
+  "site": "troveo.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Licenses rights-cleared video, audio, text, workflow, gaming and robotics data, with custom sourcing and annotation.",
+  "acquiredBy": null,
+  "wsd": "troveo-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "vals-ai",
+  "name": "Vals AI",
+  "site": "vals.ai",
+  "domains": [
+   "Multi-domain",
+   "Finance",
+   "Legal",
+   "Medical",
+   "Code",
+   "Math"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Public Benefits Bench",
+    "url": "https://www.vals.ai/benchmarks/public-benefits-bench"
+   },
+   {
+    "name": "Vibe Code Bench",
+    "url": "https://www.vals.ai/benchmarks/vibe-code"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Evaluation software, expert-built benchmarks and review tools for testing models on practical, domain-specific tasks.",
+  "acquiredBy": null,
+  "wsd": "vals-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "visionlab-ai",
+  "name": "VisionLab AI",
+  "site": "thevisionlab.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Real factory video with SOP-linked annotations, giving physical-AI teams structured examples of industrial work.",
+  "acquiredBy": null,
+  "wsd": "visionlab-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "watt",
+  "name": "Watt",
+  "site": "wattdata.ai",
+  "domains": [
+   "Multi-domain",
+   "Finance"
+  ],
+  "location": "Nashville",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Sources and licenses private operational datasets for training and evaluation, currently focused on energy and industrial records.",
+  "acquiredBy": null,
+  "wsd": "watt",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "xplore-ai",
+  "name": "Xplore AI",
+  "site": "xplore.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "RWE-bench",
+    "url": "https://xplore.ai/rwe-bench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Expert-designed RL environments and evals for mechanical, electrical and aerospace engineering, using professional tools.",
+  "acquiredBy": null,
+  "wsd": "xplore-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "6thsense",
+  "name": "6thSense",
+  "site": "6thsense.dev",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Builds a wearable touch sensor and a first-person stereo camera, and sells the synced touch, video and motion data to dexterous-robotics teams.",
+  "acquiredBy": null,
+  "wsd": "6thsense",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "aichamp",
+  "name": "AIChamp",
+  "site": "aichamp.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Simulation"
+  ],
+  "description": "Physics-verified simulation environments and large-scale robot-policy evaluations, returning scores, videos and failure analysis.",
+  "acquiredBy": null,
+  "wsd": "aichamp",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "archal",
+  "name": "Archal",
+  "site": "archal.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Resettable API sandboxes that mimic third-party services, so teams can train and test agents without touching live accounts.",
+  "acquiredBy": null,
+  "wsd": "archal",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "archangel-health",
+  "name": "Archangel Health",
+  "site": "archangelhealth.ai",
+  "domains": [
+   "Medical"
+  ],
+  "location": "Berkeley",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Medical AI data: tool-calling RL environments in a sandboxed EHR, physician-written answers and rubrics, de-identified records and custom evals.",
+  "acquiredBy": null,
+  "wsd": "archangel-health",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "arga-labs",
+  "name": "Arga Labs",
+  "site": "argalabs.com",
+  "domains": [
+   "Multi-domain",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "ArgaBench",
+    "url": "https://www.argalabs.com/benchmark"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Simulation"
+  ],
+  "description": "Stateful replicas of business software where agents can be trained and tested on realistic workflows, away from production systems.",
+  "acquiredBy": null,
+  "wsd": "arga-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "asimov",
+  "name": "Asimov",
+  "site": "tryasimov.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Records first-person video and sensor data of people doing everyday tasks at home and at work, annotated for humanoid robotics.",
+  "acquiredBy": null,
+  "wsd": "asimov",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "besimple-ai",
+  "name": "Besimple AI",
+  "site": "besimple.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Vocal Affect Bench",
+    "url": "https://besimple.ai/blogs/vocal-affect-bench"
+   },
+   {
+    "name": "Voice Code Bench",
+    "url": "https://besimple.ai/research/voice-code-bench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Licensed conversational audio, expert annotation and benchmarks for teams training and evaluating speech and voice models.",
+  "acquiredBy": null,
+  "wsd": "besimple-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "biostack-platforms",
+  "name": "BioStack Platforms",
+  "site": "getbiostack.com",
+  "domains": [
+   "Medical",
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Medical-Imaging Benchmark",
+    "url": "https://www.getbiostack.com/blog/we-made-medical-ai-show-its-work-part1"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Clinical and preclinical data, healthcare training environments and evaluation tools for medical and drug-discovery models.",
+  "acquiredBy": null,
+  "wsd": "biostack-platforms",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "coarena",
+  "name": "Coarena",
+  "site": "coarena.ai",
+  "domains": [
+   "Computer use"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "A public arena where people vote blind between two computer-use agents; the resulting preference data is licensed to AI labs.",
+  "acquiredBy": null,
+  "wsd": "coarena",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "cortex-ai",
+  "name": "Cortex AI",
+  "site": "cortexrobot.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Real workplace video and robot trajectories for embodied AI, plus human-supervised robot rollouts and evaluations.",
+  "acquiredBy": null,
+  "wsd": "cortex-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "cuebench",
+  "name": "CueBench",
+  "site": "cuebench.dev",
+  "domains": [
+   "Science",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "RL environments and task benchmarks for hard scientific-reasoning and performance-engineering problems.",
+  "acquiredBy": null,
+  "wsd": "cuebench",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "eigent-ai",
+  "name": "Eigent AI",
+  "site": "eigent.ai",
+  "domains": [
+   "Multi-domain",
+   "Browser",
+   "Enterprise"
+  ],
+  "location": "London",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Toolathlon-GYM",
+    "url": "https://github.com/eigent-ai/toolathlon_gym"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "An open-source multi-agent desktop workforce, plus custom RL environments, benchmarks and training loops for enterprise teams.",
+  "acquiredBy": null,
+  "wsd": "eigent-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "enact",
+  "name": "Enact",
+  "site": "enact.company",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Finds where robot models fail on real hardware, records targeted recovery demonstrations, then fine-tunes and evaluates the models.",
+  "acquiredBy": null,
+  "wsd": "enact",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "exponential",
+  "name": "exponential",
+  "site": "expsec.ai",
+  "domains": [
+   "Security"
+  ],
+  "location": "Tübingen",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Multi-agent security environments for RL post-training, security training data and adaptive red-team evaluations.",
+  "acquiredBy": null,
+  "wsd": "exponential",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "flevy",
+  "name": "Flevy",
+  "site": "bds.flevy.com",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Business-template marketplace that catalogues documents held by firms and consultants and offers them to AI labs for licensing.",
+  "acquiredBy": null,
+  "wsd": "flevy",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "groundtruth",
+  "name": "GroundTruth",
+  "site": "ground-truth.in",
+  "domains": [
+   "Finance",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "Pune",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "BFSI-Bench",
+    "url": ""
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Benchmark licensing and custom evaluations, including a benchmark on Indian financial regulation, plus multimodal training data.",
+  "acquiredBy": null,
+  "wsd": "groundtruth",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "hiloop",
+  "name": "hiloop",
+  "site": "hiloop.ai",
+  "domains": [
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "RL infrastructure"
+  ],
+  "description": "Automated research infrastructure that runs experiments across a team's models, data and prompts against the team's own evals.",
+  "acquiredBy": null,
+  "wsd": "hiloop",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "hyperprior-research",
+  "name": "HyperPrior Research",
+  "site": "hyperprior.net",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "London",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "A small, self-funded research group that takes commissions to build execution environments for tool use, coding and theory.",
+  "acquiredBy": null,
+  "wsd": "hyperprior-research",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "intelligence",
+  "name": "Intelligence",
+  "site": "intelligence.ai",
+  "domains": [
+   "Code",
+   "Creative",
+   "Games",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Audio Arena",
+    "url": "https://github.com/Design-Arena/audio-arena-bench"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Runs DesignArena, where people vote between AI-generated websites, games and media, and sells model evaluations to labs.",
+  "acquiredBy": null,
+  "wsd": "intelligence",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "kled",
+  "name": "Kled",
+  "site": "kled.ai",
+  "domains": [
+   "Multi-domain",
+   "Medical"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "A marketplace that curates and licenses video, image, audio and text datasets from contributors and rights holders.",
+  "acquiredBy": null,
+  "wsd": "kled",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "lightwrk",
+  "name": "LightWrk",
+  "site": "lightwrk.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Expert reasoning annotations, preference signals and evaluation workflows for robotics, physical-AI and world-model teams.",
+  "acquiredBy": null,
+  "wsd": "lightwrk",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "macrodata-labs",
+  "name": "Macrodata Labs",
+  "site": "macrodata.co",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Paris",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "WGO-Bench",
+    "url": "https://huggingface.co/datasets/macrodata/WGO-Bench"
+   }
+  ],
+  "offerings": [
+   "Data annotation"
+  ],
+  "description": "Processes robot and first-person video into timestamped action labels, 3D hand tracks and task-progress signals.",
+  "acquiredBy": null,
+  "wsd": "macrodata-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "magma",
+  "name": "Magma",
+  "site": "magmahq.ai",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data"
+  ],
+  "description": "Collects approved agent traces, corrections and completed workflows from companies, anonymises them and licenses them to labs.",
+  "acquiredBy": null,
+  "wsd": "magma",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "maingen",
+  "name": "Maingen",
+  "site": "maingen.ai",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SolarBench",
+    "url": "https://solarbench.maingen.ai/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Industrial-operations simulations, RL environments and benchmarks, from running solar portfolios to running factories.",
+  "acquiredBy": null,
+  "wsd": "maingen",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "matrices",
+  "name": "Matrices",
+  "site": "matrices.ai",
+  "domains": [
+   "Computer use",
+   "Browser",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Simulation"
+  ],
+  "description": "Simulated computer-use environments where multimodal agents practise browser and workplace tasks with reinforcement learning.",
+  "acquiredBy": null,
+  "wsd": "matrices",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "million",
+  "name": "Million",
+  "site": "million.dev",
+  "domains": [
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "ReactBench",
+    "url": "https://www.reactbench.com/blog"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "A research lab building frontend coding data, RL environments and evals for coding agents.",
+  "acquiredBy": null,
+  "wsd": "million",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "miro-advisory",
+  "name": "Miro Advisory",
+  "site": "miroadvisory.com",
+  "domains": [
+   "Code",
+   "Enterprise"
+  ],
+  "location": "Miami",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Helps businesses license their operating history, and software companies their private codebases, to AI labs.",
+  "acquiredBy": null,
+  "wsd": "miro-advisory",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "monte",
+  "name": "Monte",
+  "site": "trymonte.ai",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "Post-training and continual-learning infrastructure for evaluating models on work tasks and improving agents from real feedback.",
+  "acquiredBy": null,
+  "wsd": "monte",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "noumad",
+  "name": "Noumad",
+  "site": "noumad.ai",
+  "domains": [
+   "Science",
+   "Robotics",
+   "Security",
+   "Multi-domain"
+  ],
+  "location": "Austin",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "SecureAssemblyGym",
+    "url": "https://noumad.ai/research/secure-assembly-gym"
+   },
+   {
+    "name": "NaturalnessGym",
+    "url": "https://noumad.ai/research/naturalness-gym"
+   }
+  ],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Formally verified RL environments for long-horizon problems in ML, computational science, robotics and cybersecurity.",
+  "acquiredBy": null,
+  "wsd": "noumad",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "nyne-ai",
+  "name": "Nyne AI",
+  "site": "nyne.ai",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Licenses and de-identifies workflow data from companies into training and evaluation sets, and connects labs with specialists.",
+  "acquiredBy": null,
+  "wsd": "nyne-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "olam-labs",
+  "name": "Olam Labs",
+  "site": "olamlabs.ai",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Enterprise",
+   "Finance",
+   "Games",
+   "Security",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Multi-Agent Arena",
+    "url": "https://olamlabs.ai/arena"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Simulated multi-agent environments, behavioural evals and game-derived data for social, agentic and safety capabilities.",
+  "acquiredBy": null,
+  "wsd": "olam-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "opentrain-ai",
+  "name": "OpenTrain AI",
+  "site": "opentrain.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Seattle",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Connects labs with vetted experts for RLHF, evaluation, red-teaming and annotation, hired directly or as a managed team.",
+  "acquiredBy": null,
+  "wsd": "opentrain-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "osseus",
+  "name": "Osseus",
+  "site": "osseus.ai",
+  "domains": [
+   "Medical",
+   "Science"
+  ],
+  "location": "London",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Medical and biological evaluations, RL environments and datasets for frontier labs and pharma; also post-trains health models.",
+  "acquiredBy": null,
+  "wsd": "osseus",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "panoptive",
+  "name": "Panoptive",
+  "site": "panoptive.com",
+  "domains": [
+   "Medical"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "ClinOpsBench",
+    "url": "https://panoptive.com/research/trial-oversight"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Agent software for clinical-trial operations, and a simulated trial-oversight environment where agents are graded on their work.",
+  "acquiredBy": null,
+  "wsd": "panoptive",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "paper-instruments",
+  "name": "Paper Instruments",
+  "site": "paperinstruments.com",
+  "domains": [
+   "Finance",
+   "Legal",
+   "Medical",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "DiligenceBench",
+    "url": "https://huggingface.co/datasets/paperinstruments/diligence-bench"
+   }
+  ],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data",
+   "RL infrastructure"
+  ],
+  "description": "Post-trains models and builds benchmarks and infrastructure for knowledge-intensive work such as due diligence.",
+  "acquiredBy": null,
+  "wsd": "paper-instruments",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "petrarch",
+  "name": "Petrarch",
+  "site": "petrarch.co",
+  "domains": [
+   "Enterprise",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Sources operational records under contract, de-identifies them inside the supplier's own environment and licenses them to labs.",
+  "acquiredBy": null,
+  "wsd": "petrarch",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "polymath",
+  "name": "Polymath",
+  "site": "polymathlabs.ai",
+  "domains": [
+   "Multi-domain",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Horizon-SWE",
+    "url": "https://www.polymathlabs.ai/horizon-swe"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Simulation"
+  ],
+  "description": "Simulated environments, tasks and verifiers for training and evaluating long-horizon agents.",
+  "acquiredBy": null,
+  "wsd": "polymath",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "raycaster",
+  "name": "Raycaster",
+  "site": "raycaster.ai",
+  "domains": [
+   "Medical",
+   "Enterprise",
+   "Multi-domain"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Biopharma Bench",
+    "url": "https://eval.raycaster.ai/benchmarks/biopharma-bench/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Evaluations, data and reproducible environments for agents doing professional work in documents and spreadsheets.",
+  "acquiredBy": null,
+  "wsd": "raycaster",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sherpa-labs",
+  "name": "Sherpa Labs",
+  "site": "sherpalabs.ai",
+  "domains": [
+   "Finance",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "megafund-bench-1",
+    "url": "https://www.sherpalabs.ai/benchmarks/finance"
+   },
+   {
+    "name": "prod-bench-1",
+    "url": "https://www.sherpalabs.ai/benchmarks/coding"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Finance and coding RL environments with tasks written by private-equity professionals and senior engineers.",
+  "acquiredBy": null,
+  "wsd": "sherpa-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sticker",
+  "name": "Sticker",
+  "site": "usesticker.com",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "RL environments and benchmarks for procurement work: backorders, purchasing policies and mismatched invoices.",
+  "acquiredBy": null,
+  "wsd": "sticker",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "synthetic-sciences",
+  "name": "Synthetic Sciences",
+  "site": "syntheticsciences.ai",
+  "domains": [
+   "Science"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "An AI co-scientist workbench for research teams; also builds scientific evals and long-horizon RL environments for labs.",
+  "acquiredBy": null,
+  "wsd": "synthetic-sciences",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "telegraph-lab",
+  "name": "Telegraph Lab",
+  "site": "telegraphlab.com",
+  "domains": [
+   "Enterprise",
+   "Finance",
+   "Code"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Sources business records, clears the data rights, de-identifies and structures them, and delivers them to AI labs.",
+  "acquiredBy": null,
+  "wsd": "telegraph-lab",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "tensortest",
+  "name": "TensorTest",
+  "site": "tensortest.com",
+  "domains": [
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "TimelineBench",
+    "url": ""
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Private evals, RL environments and expert data for creative agents, starting with video editing.",
+  "acquiredBy": null,
+  "wsd": "tensortest",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "the-general-data-company",
+  "name": "The General Data Company",
+  "site": "thegeneraldata.com",
+  "domains": [
+   "Finance",
+   "Legal",
+   "Medical",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Food & beverage OEE benchmarks",
+    "url": "https://thegeneraldata.com/browse/fca-benchmarks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Licenses anonymised records and workflow datasets from European businesses, including held-out benchmarks and RL environments.",
+  "acquiredBy": null,
+  "wsd": "the-general-data-company",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "theta-lab",
+  "name": "Theta Lab",
+  "site": "thetalab.tech",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "RL infrastructure"
+  ],
+  "description": "On-prem agent-training infrastructure that turns production traces into private RL environments and custom models.",
+  "acquiredBy": null,
+  "wsd": "theta-lab",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "traverse",
+  "name": "Traverse",
+  "site": "traverse.so",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Human data",
+   "Training data"
+  ],
+  "description": "RL environments and training data for ambiguous professional work that depends on judgment and long-horizon reasoning.",
+  "acquiredBy": null,
+  "wsd": "traverse",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "veris-ai",
+  "name": "Veris AI",
+  "site": "veris.ai",
+  "domains": [
+   "Multi-domain",
+   "Enterprise",
+   "Finance",
+   "Code"
+  ],
+  "location": "NYC",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "VAmoS Bench",
+    "url": "https://veris.ai/leaderboard"
+   },
+   {
+    "name": "BankingBench",
+    "url": "https://veris.ai/blog/bankingbench-measuring-model-performance"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "RL infrastructure"
+  ],
+  "description": "A simulation and RL platform that recreates enterprise tools, systems and users for training and testing agents.",
+  "acquiredBy": null,
+  "wsd": "veris-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "vibrant-labs",
+  "name": "Vibrant Labs",
+  "site": "vibrantlabs.com",
+  "domains": [
+   "Multi-domain",
+   "Computer use",
+   "Browser",
+   "Enterprise"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "ITSMBench",
+    "url": "https://github.com/vibrantlabsai/Enterprise-Worlds"
+   },
+   {
+    "name": "Ecom Bench",
+    "url": "https://app.primeintellect.ai/dashboard/environments/vibrantlabsai/ecom-bench"
+   },
+   {
+    "name": "PA Bench",
+    "url": "https://github.com/vibrantlabsai/PA-Bench"
+   },
+   {
+    "name": "Cloning Bench",
+    "url": "https://github.com/vibrantlabsai/cloning-bench"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "RL-ready simulated environments, tasks and benchmarks for long-horizon browser, computer-use and enterprise agents.",
+  "acquiredBy": null,
+  "wsd": "vibrant-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "3dch-media",
+  "name": "3DCH Media",
+  "site": "3dchmedia.com",
+  "domains": [
+   "Creative"
+  ],
+  "location": "London",
+  "otherLocations": [
+   "Melbourne",
+   "Berlin"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Documentary producer and distributor that licenses its archive of raw and edited video, including 3D, 4K and VR footage, as AI training data.",
+  "acquiredBy": null,
+  "wsd": "3dch-media",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "aitraining-jobs",
+  "name": "AITraining.jobs",
+  "site": "aitraining.jobs",
+  "domains": [
+   "Medical",
+   "Legal",
+   "Finance",
+   "Code",
+   "Science",
+   "Math",
+   "Security",
+   "Multi-domain"
+  ],
+  "location": "United States",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data"
+  ],
+  "description": "Runs expert data projects with US professionals: evaluations, rubrics, preference data, RL environment tasks and red-teaming.",
+  "acquiredBy": null,
+  "wsd": "aitraining-jobs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "aktoria-robotics",
+  "name": "Aktoria Robotics",
+  "site": "aktoria.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Sells robot teleoperation episodes to robotics labs, along with teleop software and an operations centre staffed by its own operators.",
+  "acquiredBy": null,
+  "wsd": "aktoria-robotics",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "algivra",
+  "name": "Algivra",
+  "site": "algivraai.com",
+  "domains": [],
+  "location": "United States",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Data annotation"
+  ],
+  "description": "Annotation for AI training with a focus on Chinese, Japanese and Korean: audio transcription, text labelling, and image and video annotation.",
+  "acquiredBy": null,
+  "wsd": "algivra",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "autelica",
+  "name": "Autelica",
+  "site": "autelica.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "SF Bay Area",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Data annotation",
+   "Simulation"
+  ],
+  "description": "Captures real deployment sites with drones or fixed cameras, including people's body and hand motion, and rebuilds them as robot simulations.",
+  "acquiredBy": null,
+  "wsd": "autelica",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "cint",
+  "name": "Cint",
+  "site": "cint.com",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Stockholm",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Survey-panel company that collects commissioned text, audio and video responses from its respondent network for training and validation.",
+  "acquiredBy": "a Triton Partners-led consortium",
+  "wsd": "cint",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "collectdata",
+  "name": "CollectData",
+  "site": "collectdata.io",
+  "domains": [
+   "Robotics",
+   "Medical"
+  ],
+  "location": "Bothell",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Custom collection studies in which paid contributors capture video, LiDAR depth, audio and motion with phones and smart glasses.",
+  "acquiredBy": null,
+  "wsd": "collectdata",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "consequence-labs",
+  "name": "Consequence Labs",
+  "site": "consequencelabs.com",
+  "domains": [
+   "Enterprise",
+   "Computer use",
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Custom human-generated training and evaluation data: workflow demonstrations, speech, expert judgments and annotations.",
+  "acquiredBy": null,
+  "wsd": "consequence-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "dare-labs",
+  "name": "DARE Labs",
+  "site": "darelabs.net",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Atlanta",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Cerebro, a data refinery that turns a company's operational data into supervised training sets, RL data and outcome-graded environments.",
+  "acquiredBy": null,
+  "wsd": "dare-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "decisionfacts",
+  "name": "DecisionFacts",
+  "site": "decisionfacts.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Santa Clara",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation",
+   "Simulation"
+  ],
+  "description": "Custom robot data collection: teleoperated and handheld (UMI) manipulation demos, with annotation and per-episode checks.",
+  "acquiredBy": null,
+  "wsd": "decisionfacts",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "deepllmdata",
+  "name": "DeepLLMData",
+  "site": "deepllmdata.com",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Browser",
+   "Enterprise",
+   "Finance",
+   "Medical",
+   "Legal",
+   "Science",
+   "Math",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [
+   "Mumbai",
+   "Delhi"
+  ],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert training and evaluation data: repo-level software-engineering trajectories with tests, plus browser and desktop computer-use workflows.",
+  "acquiredBy": null,
+  "wsd": "deepllmdata",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "fasterlabeling",
+  "name": "FasterLabeling",
+  "site": "fasterlabeling.com",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Browser",
+   "Finance",
+   "Math",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "United States",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Data annotation"
+  ],
+  "description": "Builds RL environments to order (coding, browser, computer-use and tool-use tasks with programmatic graders), shipped as Docker images.",
+  "acquiredBy": null,
+  "wsd": "fasterlabeling",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "fig",
+  "name": "Fig",
+  "site": "data.fig.inc",
+  "domains": [
+   "Computer use"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Computer-use training data from people's real, unscripted work, including hundreds of hours of consented desktop recordings.",
+  "acquiredBy": null,
+  "wsd": "fig",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "fs-studio",
+  "name": "FS Studio",
+  "site": "fsstudio.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Broomfield",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Robot data collection: managed teleoperation on customers' own robots, egocentric human capture and handheld-gripper demonstrations.",
+  "acquiredBy": null,
+  "wsd": "fs-studio",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "genrobot-ai",
+  "name": "GenRobot AI",
+  "site": "genrobot.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Beijing",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Crowdsourced human demonstration data for robots and embodied AI, captured with its own head- and hand-mounted devices.",
+  "acquiredBy": null,
+  "wsd": "genrobot-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "logitly",
+  "name": "Logitly",
+  "site": "logitly.ai",
+  "domains": [
+   "Code"
+  ],
+  "location": "Hong Kong",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Generates agentic training and evaluation data with AI agents and verifies it by machine, from coding traces for SFT to DPO pairs.",
+  "acquiredBy": null,
+  "wsd": "logitly",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "macgence",
+  "name": "Macgence",
+  "site": "macgence.com",
+  "domains": [
+   "Multi-domain",
+   "Medical",
+   "Robotics"
+  ],
+  "location": "Noida",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Annotation, custom data collection and RLHF across image, video, text, audio and LiDAR, with published per-label pricing.",
+  "acquiredBy": null,
+  "wsd": "macgence",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "medcase",
+  "name": "Medcase",
+  "site": "medcase.health",
+  "domains": [
+   "Medical"
+  ],
+  "location": "Manhasset, NY",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Data annotation"
+  ],
+  "description": "Medical annotation by licensed clinicians matched by specialty, plus clinical AI evaluation and validation studies.",
+  "acquiredBy": null,
+  "wsd": "medcase",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "navaday",
+  "name": "Navaday",
+  "site": "navaday.ai",
+  "domains": [
+   "Finance",
+   "Legal",
+   "Medical",
+   "Science",
+   "Math",
+   "Code",
+   "Enterprise"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Expert-written training examples, corrections, answer comparisons and held-out test sets across professional fields.",
+  "acquiredBy": null,
+  "wsd": "navaday",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "opentraining",
+  "name": "OpenTraining",
+  "site": "opentraining.ai",
+  "domains": [
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Licenses first-person video of skilled industrial work, recorded by paid workers on smart glasses, to humanoid-robot makers.",
+  "acquiredBy": null,
+  "wsd": "opentraining",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "operavue",
+  "name": "Operavue",
+  "site": "operavue.com",
+  "domains": [
+   "Medical",
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Surgical AI data: evaluations with surgeon review and surgical video, scoped project by project.",
+  "acquiredBy": null,
+  "wsd": "operavue",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "poindexter-labs",
+  "name": "Poindexter Labs",
+  "site": "poindexterlabs.ai",
+  "domains": [
+   "Finance",
+   "Legal",
+   "Multi-domain"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Data annotation"
+  ],
+  "description": "Expert annotation and evaluation for frontier AI teams, plus a collaborative platform for expert-led model training.",
+  "acquiredBy": null,
+  "wsd": "poindexter-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "polyshares",
+  "name": "Polyshares",
+  "site": "polyshares.com",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Training data"
+  ],
+  "description": "Licenses companies' working records (chat, documents, email, CRM history, tickets and ERP exports) directly for AI training.",
+  "acquiredBy": null,
+  "wsd": "polyshares",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "poseidon",
+  "name": "Poseidon",
+  "site": "psdn.ai",
+  "domains": [
+   "Robotics",
+   "Computer use",
+   "Code",
+   "Math",
+   "Science",
+   "Multi-domain"
+  ],
+  "location": "United States",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Physical-AI training data: egocentric task video, robot manipulation, speech and motion capture, plus custom collection.",
+  "acquiredBy": null,
+  "wsd": "poseidon",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "provision",
+  "name": "Provision",
+  "site": "provisionlabs.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Training data"
+  ],
+  "description": "Real-world multimodal training data, physical-world evaluations and deployment support for robotics teams.",
+  "acquiredBy": null,
+  "wsd": "provision",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "readysolve",
+  "name": "ReadySolve",
+  "site": "readysolve.sh",
+  "domains": [
+   "Enterprise"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "MartechBench",
+    "url": "https://readysolve.sh/martechbench/trace"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks"
+  ],
+  "description": "Licenses an enterprise marketing-workflow environment, with deterministic task checks, for RL and evaluation.",
+  "acquiredBy": null,
+  "wsd": "readysolve",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "redpine",
+  "name": "Redpine",
+  "site": "redpine.ai",
+  "domains": [
+   "Science",
+   "Medical",
+   "Legal",
+   "Finance",
+   "Code",
+   "Robotics",
+   "Multi-domain"
+  ],
+  "location": "Stockholm",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data"
+  ],
+  "description": "Licenses non-public data from publishers and research firms; its Science product lets agents search paid full-text papers.",
+  "acquiredBy": null,
+  "wsd": "redpine",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "rl-labs",
+  "name": "RL Labs",
+  "site": "rllabs.ai",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Security",
+   "Enterprise"
+  ],
+  "location": null,
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments"
+  ],
+  "description": "Long-horizon software-engineering environments for training models on complex, multi-step coding tasks.",
+  "acquiredBy": null,
+  "wsd": "rl-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "roboflow-labs",
+  "name": "Roboflow Labs",
+  "site": "labs.roboflow.com",
+  "domains": [
+   "Multi-domain",
+   "Robotics",
+   "Code",
+   "Creative"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "RF100-VL",
+    "url": "https://rf100-vl.org/"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Training data",
+   "Data annotation"
+  ],
+  "description": "Roboflow's applied research arm: visual data and evaluations built around a buyer's own images and operating conditions.",
+  "acquiredBy": null,
+  "wsd": "roboflow-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "searchmarker-ai",
+  "name": "SearchMarker AI",
+  "site": "searchmarker.ai",
+  "domains": [
+   "Multi-domain"
+  ],
+  "location": "Canada",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Human feedback and evaluation, with people judging answers for accuracy, usefulness and safety, plus rubrics and specialist work.",
+  "acquiredBy": null,
+  "wsd": "searchmarker-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "sequency-labs",
+  "name": "Sequency Labs",
+  "site": "sequencylabs.com",
+  "domains": [
+   "Science"
+  ],
+  "location": "Palo Alto",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Training data"
+  ],
+  "description": "Runs wet-lab chemistry for AI agents: an agent plans the synthesis, Sequency runs the reactions and returns the data.",
+  "acquiredBy": null,
+  "wsd": "sequency-labs",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "tiki-ai",
+  "name": "Tiki AI",
+  "site": "tikiai.co",
+  "domains": [
+   "Code",
+   "Computer use",
+   "Browser",
+   "Science",
+   "Games",
+   "Legal",
+   "Medical",
+   "Multi-domain"
+  ],
+  "location": "SF",
+  "otherLocations": [],
+  "benchmarks": [
+   {
+    "name": "Image-to-Code",
+    "url": "https://tikiai.co/benchmarks"
+   },
+   {
+    "name": "Assistant Reliability Bench",
+    "url": "https://tikiai.co/benchmarks"
+   }
+  ],
+  "offerings": [
+   "RL environments",
+   "Evals & benchmarks",
+   "Human data",
+   "Training data"
+  ],
+  "description": "Custom post-training data: coding RL environments, computer-use SFT data and MCP tool-use environments.",
+  "acquiredBy": null,
+  "wsd": "tiki-ai",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "trustam",
+  "name": "TrustAm",
+  "site": "trustamai.com",
+  "domains": [
+   "Robotics"
+  ],
+  "location": "Lagos",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data"
+  ],
+  "description": "Records head-mounted, first-person video of tradespeople at work in Nigeria and sells it as training data.",
+  "acquiredBy": null,
+  "wsd": "trustam",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "twinbay",
+  "name": "Twinbay",
+  "site": "twinbay.ai",
+  "domains": [
+   "Enterprise",
+   "Finance"
+  ],
+  "location": "United States",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "RL environments",
+   "Simulation"
+  ],
+  "description": "Hand-built, stateful copies of third-party APIs such as Stripe, HubSpot and GitHub for training and evaluating agents.",
+  "acquiredBy": null,
+  "wsd": "twinbay",
+  "sources": [
+   "wsd"
+  ]
+ },
+ {
+  "id": "voxelcore",
+  "name": "VoxelCore",
+  "site": "voxelcore3d.com",
+  "domains": [
+   "Robotics",
+   "Creative"
+  ],
+  "location": "Singapore",
+  "otherLocations": [],
+  "benchmarks": [],
+  "offerings": [
+   "Human data",
+   "Training data",
+   "Simulation"
+  ],
+  "description": "Spatial training data for world models, VLA systems, driving and robotics, from decomposable 3D objects to indoor scenes.",
+  "acquiredBy": null,
+  "wsd": "voxelcore",
+  "sources": [
+   "wsd"
+  ]
+ }
+]

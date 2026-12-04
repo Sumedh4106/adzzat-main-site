@@ -1,0 +1,719 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --color-mercor-bg: #ffffff;
+    --color-mercor-card: rgba(0, 0, 0, 0.03);
+    --color-mercor-border: rgba(0, 0, 0, 0.1);
+    --color-mercor-text-muted: #666666;
+
+    /* Custom Adzzat Brand Colors */
+    --color-brand-navy: #3b4f80;
+    --color-brand-navy-light: #4c629d;
+    --color-brand-navy-dark: #304163;
+
+    /* ── Platform revamp design tokens ──────────────────────────
+       The platform UI overhaul (Dashboard/Profile/Referrals/Alerts/
+       Settings + shell) uses a deep ink-navy anchor, an emerald
+       "match/opportunity" accent, and cool-slate neutrals. The accent
+       is namespaced `match-*` (NOT `accent-*`) so it never clobbers the
+       shadcn `--color-accent` token used by generated components. */
+    --color-ink: #161e36;          /* logo navy — headings / primary text */
+    --color-ink-soft: #25304f;
+    --color-navy-700: #2a3a5e;     /* darker brand-navy for gradients */
+    --color-navy-tint: #eef1f8;    /* faint navy wash for selected surfaces */
+    --color-navy-tint-2: #e2e7f3;
+
+    --color-match: #12b886;        /* spring emerald — the match signal */
+    --color-match-strong: #0e9c73;
+    --color-match-soft: #e5f7f0;
+    --color-match-ink: #075e45;
+
+    --color-warn: #f59e0b;
+    --color-warn-soft: #fef3e2;
+    --color-rose: #e5484d;
+    --color-rose-soft: #fdecec;
+
+    --color-canvas: #f5f6f9;       /* app canvas */
+    --color-canvas-2: #eff1f5;
+    --color-line: #e6e9ef;         /* hairlines */
+    --color-line-2: #d7dce6;
+    --color-text-2: #5a6478;       /* secondary text */
+    --color-text-3: #8a93a6;       /* tertiary / captions */
+
+    /* Font-family utilities: `font-display` (Space Grotesk) for headings,
+       `font-sans` (Plus Jakarta Sans) as the global body family. */
+    --font-display: "Space Grotesk", "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+
+    /* shadcn/ui compatibility tokens (used by generated components) */
+    --color-background: #ffffff;
+    --color-foreground: #111111;
+    --color-primary: var(--color-brand-navy);
+    --color-primary-foreground: #ffffff;
+
+    --color-secondary: rgba(59, 79, 128, 0.08);
+    --color-secondary-foreground: #1b2546;
+
+    --color-accent: rgba(59, 79, 128, 0.10);
+    --color-accent-foreground: #1b2546;
+
+    --color-muted: #f3f4f6;
+    --color-muted-foreground: #6b7280;
+
+    --color-border: rgba(17, 24, 39, 0.12);
+    --color-input: rgba(17, 24, 39, 0.12);
+    --color-ring: var(--color-brand-navy);
+
+    --color-destructive: #ef4444;
+
+    --animate-fade-in-up: fade-in-up 0.15s ease-out forwards;
+    --animate-glow-pulse: glow-pulse 3s infinite alternate;
+
+    @keyframes fade-in-up {
+        0% {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes glow-pulse {
+        0% {
+            box-shadow: 0 0 15px 0px rgba(0, 0, 0, 0.05);
+        }
+
+        100% {
+            box-shadow: 0 0 30px 10px rgba(0, 0, 0, 0.1);
+        }
+    }
+}
+
+:root {
+    color-scheme: light;
+}
+
+/* Type finish: legible rendering, balanced headings (no lone last words),
+   and a selection colour taken from the existing navy tint. */
+html {
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+}
+:where(h1, h2, h3, h4) {
+    text-wrap: balance;
+}
+:where(p, li, dd) {
+    text-wrap: pretty;
+}
+::selection {
+    background-color: var(--color-navy-tint-2);
+    color: var(--color-ink);
+}
+
+body {
+    background-color: whitesmoke;
+    color: #111111;
+    /* Global body family: Plus Jakarta Sans (platform revamp). Falls back to
+       Inter, which is still loaded, so nothing regresses if the font is slow. */
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    letter-spacing: -0.006em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Platform revamp shared utilities ────────────────────────────── */
+/* Distinctive display type for headings/marks. */
+.font-display,
+.display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+}
+
+/* ── Landing marketing surface — Inter / Inter Display ────────────────
+   The public landing is set entirely in Inter. The `opsz` axis is loaded
+   in index.html (Inter:opsz,wght@14..32,…), so `font-optical-sizing: auto`
+   renders the large hero/section headings in the *Display* optical cut
+   (tighter spacing, refined letterforms) while body copy keeps the *Text*
+   cut — exactly the "Inter Display" look from the design. Scoped to
+   `.landing` so the rest of the app keeps Space Grotesk / Jakarta Sans. */
+.landing,
+.landing-type {
+    font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-optical-sizing: auto;
+}
+.landing .font-display,
+.landing .display,
+.landing-type .font-display,
+.landing-type .display {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.022em;
+}
+
+/* Soft, layered card shadows used across the revamped surfaces. */
+.shadow-soft {
+    box-shadow: 0 1px 2px rgba(20, 30, 54, .04), 0 1px 3px rgba(20, 30, 54, .06);
+}
+.shadow-soft-lg {
+    box-shadow: 0 4px 12px rgba(20, 30, 54, .06), 0 2px 6px rgba(20, 30, 54, .05);
+}
+.shadow-pop {
+    box-shadow: 0 24px 60px -18px rgba(20, 30, 54, .30);
+}
+
+/* Transform-only entrance — content stays visible even if it never advances
+   (reduced-motion, offscreen render). Mirrors the prototype's fade-up. */
+@keyframes platform-fade-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: none; }
+}
+.fade-up {
+    animation: platform-fade-up .45s cubic-bezier(.22, 1, .36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+    .fade-up { animation-duration: .001ms; }
+}
+
+/* ── Blog prose ──────────────────────────────────────────────────────
+   Editorial long-form typography for published posts + the admin live
+   preview. Hand-tuned to the design tokens (no typography plugin) so the
+   reading experience matches the brand rather than a generic default. */
+.blog-prose {
+    color: var(--color-ink-soft);
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+}
+.blog-prose > :first-child { margin-top: 0; }
+.blog-prose > :last-child { margin-bottom: 0; }
+.blog-prose h1,
+.blog-prose h2,
+.blog-prose h3,
+.blog-prose h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    scroll-margin-top: 6rem;
+}
+.blog-prose h2 { font-size: 1.75rem; font-weight: 700; margin: 2.5rem 0 1rem; }
+.blog-prose h3 { font-size: 1.35rem; font-weight: 700; margin: 2rem 0 .75rem; }
+.blog-prose h4 { font-size: 1.1rem; font-weight: 700; margin: 1.5rem 0 .5rem; }
+.blog-prose p { margin: 1.25rem 0; }
+.blog-prose a {
+    color: var(--color-match-ink);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    font-weight: 500;
+}
+.blog-prose a:hover { color: var(--color-match-strong); }
+.blog-prose strong { color: var(--color-ink); font-weight: 700; }
+.blog-prose ul,
+.blog-prose ol { margin: 1.25rem 0; padding-left: 1.5rem; }
+.blog-prose ul { list-style: disc; }
+.blog-prose ol { list-style: decimal; }
+.blog-prose li { margin: .4rem 0; }
+.blog-prose li::marker { color: var(--color-text-3); }
+.blog-prose blockquote {
+    margin: 1.75rem 0;
+    padding: .25rem 1.25rem;
+    border-left: 3px solid var(--color-match);
+    color: var(--color-text-2);
+    font-style: italic;
+}
+.blog-prose code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .9em;
+    background: var(--color-canvas-2);
+    padding: .15em .4em;
+    border-radius: 6px;
+}
+.blog-prose pre {
+    margin: 1.75rem 0;
+    padding: 1.1rem 1.25rem;
+    background: var(--color-ink);
+    color: #e8ecf5;
+    border-radius: 14px;
+    overflow-x: auto;
+    font-size: .95rem;
+    line-height: 1.6;
+}
+.blog-prose pre code { background: transparent; padding: 0; color: inherit; }
+.blog-prose img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 2rem 0;
+    border: 1px solid var(--color-line);
+}
+.blog-prose figure { margin: 2rem 0; }
+.blog-prose figure img { margin: 0; }
+.blog-prose figcaption {
+    margin-top: .6rem;
+    text-align: center;
+    font-size: .875rem;
+    color: var(--color-text-3);
+}
+.blog-prose hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--color-line); }
+.blog-prose table {
+    width: 100%;
+    margin: 1.75rem 0;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+.blog-prose th,
+.blog-prose td { padding: .6rem .8rem; border: 1px solid var(--color-line); text-align: left; }
+.blog-prose th { background: var(--color-canvas); font-weight: 700; color: var(--color-ink); }
+
+/* ── Blog post page ──────────────────────────────────────────────────
+   Editorial reading styles for the public post page only (.journal-article);
+   the admin live preview keeps the plain .blog-prose look. */
+/* Set in Inter like the rest of the public site (.landing-type). */
+.journal-article .blog-prose,
+.journal-article .blog-prose :is(h1, h2, h3, h4, blockquote) {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-optical-sizing: auto;
+}
+.journal-article .blog-prose { font-size: 1.125rem; line-height: 1.78; color: var(--color-ink-soft); }
+.journal-article .blog-prose > p:first-of-type { font-size: 1.3rem; line-height: 1.6; color: var(--color-ink); }
+.journal-article .blog-prose h2 {
+    font-size: clamp(1.55rem, 2.2vw, 1.95rem);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    margin: 3.25rem 0 1rem;
+    scroll-margin-top: 140px;
+}
+.journal-article .blog-prose h3 { font-weight: 600; letter-spacing: -0.02em; scroll-margin-top: 140px; }
+/* Pull quote: navy type on a periwinkle → teal bar. */
+.journal-article .blog-prose blockquote {
+    position: relative;
+    margin: 2.5rem 0;
+    padding: 0 0 0 1.5rem;
+    border: 0;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(1.35rem, 2vw, 1.65rem);
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+    color: var(--color-brand-navy);
+}
+.journal-article .blog-prose blockquote::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.2em;
+    bottom: 0.2em;
+    width: 3px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, #819CE0 0%, #0F9487 100%);
+}
+.journal-article .blog-prose blockquote p { margin: 0; }
+.journal-article .blog-prose a { color: var(--color-brand-navy); font-weight: 600; text-decoration-color: rgba(59, 79, 128, 0.3); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.journal-article .blog-prose a:hover { color: var(--color-match-ink); text-decoration-color: currentColor; }
+.journal-article .blog-prose li::marker { color: var(--color-match); }
+
+/* Custom Utilities that might be hard with pure TW v4 arbitrary values */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+}
+
+/* Frosted-glass header bar: translucent white with a strong blur and a
+   slight saturation boost so the page colours read through softly. */
+.glass-nav {
+    background-color: rgba(255, 255, 255, 0.56);
+    backdrop-filter: blur(22px) saturate(160%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow:
+        0 8px 24px -14px rgba(40, 56, 110, 0.22),
+        0 1px 0 rgba(40, 56, 110, 0.06);
+    transition:
+        background-color 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+        backdrop-filter 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+        -webkit-backdrop-filter 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Landing, scrolled to the very top: the bar dissolves into the hero and
+   frosts back in as soon as the page moves. */
+.glass-nav--clear {
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(0px) saturate(100%);
+    -webkit-backdrop-filter: blur(0px) saturate(100%);
+    border-bottom-color: rgba(255, 255, 255, 0);
+    box-shadow:
+        0 8px 24px -14px rgba(40, 56, 110, 0),
+        0 1px 0 rgba(40, 56, 110, 0);
+}
+
+/* Over a dark section (see Navbar's data-nav-dark check): a faint dark
+   tint instead of white, and light links and logo so they stay legible. */
+.glass-nav--dark {
+    background-color: rgba(22, 30, 54, 0.18);
+    border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.glass-nav--dark .nav-links a {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.glass-nav--dark .nav-links a:hover {
+    color: #ffffff;
+}
+
+.glass-nav--dark .nav-cta {
+    background: #ffffff;
+    color: var(--color-brand-navy);
+}
+
+.glass-nav .nav-logo {
+    transition: filter 0.35s ease, transform 0.3s ease;
+}
+
+.glass-nav--dark .nav-logo {
+    filter: brightness(0) invert(1);
+}
+
+/* Slowly drifting glow layer for gradient sections. Two soft radial blobs
+   wander a few percent on long, offset loops (transform only, so it is
+   GPU-composited and never triggers layout). The parent needs
+   `relative isolate overflow-hidden`; the layer sits behind the content
+   (z-index -1 inside the isolated stacking context). */
+.gradient-drift {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    --drift-a: rgba(140, 164, 240, 0.62);
+    --drift-b: rgba(15, 148, 135, 0.30);
+}
+
+.gradient-drift--dark {
+    --drift-a: rgba(140, 166, 235, 0.62);
+    --drift-b: rgba(18, 170, 150, 0.52);
+}
+
+.gradient-drift::before,
+.gradient-drift::after {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    will-change: transform;
+}
+
+.gradient-drift::before {
+    background: radial-gradient(44% 40% at 30% 32%, var(--drift-a), transparent 72%);
+    animation: gradient-drift-a 20s ease-in-out infinite alternate;
+}
+
+.gradient-drift::after {
+    background: radial-gradient(40% 36% at 70% 72%, var(--drift-b), transparent 72%);
+    animation: gradient-drift-b 27s ease-in-out infinite alternate;
+}
+
+@keyframes gradient-drift-a {
+    0% { transform: translate3d(-8%, -4%, 0) scale(1); }
+    50% { transform: translate3d(5%, 6%, 0) scale(1.12); }
+    100% { transform: translate3d(9%, -5%, 0) scale(1.04); }
+}
+
+@keyframes gradient-drift-b {
+    0% { transform: translate3d(8%, 5%, 0) scale(1.08); }
+    50% { transform: translate3d(-5%, -4%, 0) scale(1); }
+    100% { transform: translate3d(-9%, 4%, 0) scale(1.12); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gradient-drift::before,
+    .gradient-drift::after {
+        animation: none;
+    }
+}
+
+/* Scrollable without a visible scrollbar (auth modal: it only scrolls on
+   very short screens / stacked mobile layout, and the bar looked cluttered). */
+.no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* ── Landing details ─────────────────────────────────────────────── */
+
+/* "Scroll" cue: a short highlight running along a hairline. */
+.scroll-cue-line::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 40%;
+    background: var(--color-brand-navy);
+    animation: scroll-cue 2.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+@keyframes scroll-cue {
+    0% { transform: translateX(-100%); }
+    60%, 100% { transform: translateX(260%); }
+}
+
+/* Open-roles rows: a soft gradient sweeps in from the left on hover/focus. */
+.row-sweep {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover > .row-sweep,
+.group:focus-visible > .row-sweep {
+    clip-path: inset(0 0 0 0);
+}
+
+/* FAQ: animate the answer open and closed where the browser supports
+   animating <details> (others just open instantly, as before). */
+.landing {
+    interpolate-size: allow-keywords;
+}
+.faq-item::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+        block-size 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        content-visibility 0.45s allow-discrete;
+}
+.faq-item[open]::details-content {
+    block-size: auto;
+}
+.faq-item > p {
+    opacity: 0;
+    transition: opacity 0.4s ease-out 0.05s;
+}
+.faq-item[open] > p {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .glass-nav,
+    .row-sweep,
+    .faq-item::details-content,
+    .faq-item > p {
+        transition: none;
+    }
+    .scroll-cue-line::after {
+        animation: none;
+    }
+}
+
+/* ── Companies directory ─────────────────────────────────────────────── */
+
+/* Soft periwinkle → teal light that follows the cursor across a card.
+   --mx / --my are set on pointer move by CompanyCard and by the Explore
+   job cards (which also carry .company-card). */
+.company-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    background:
+        radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(129, 156, 224, 0.16), transparent 70%),
+        radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(15, 148, 135, 0.06), transparent 75%);
+}
+.company-card:hover::before {
+    opacity: 1;
+}
+/* Explore job cards: the glow sits behind the card's content (the card is
+   `isolate`, so z-index -1 lands just above its white background). */
+.job-card-glow::before {
+    z-index: -1;
+}
+
+/* ── Community sort buttons: icon animations on click ──────────────────
+   Only the icon inside the clicked button moves (see SortIcons.jsx).
+   Each runs once, under a second, and ends exactly at the resting icon. */
+
+/* Hot: the flame flares up and flickers, then settles. Shape only: the
+   icon keeps its own colour throughout. */
+.sort-icon-hot .flame,
+.sort-icon-hot .flame-core {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+}
+.sort-icon-hot.is-playing .flame {
+    animation: fire-enrage 0.75s cubic-bezier(0.3, 0.7, 0.3, 1) both;
+}
+.sort-icon-hot.is-playing .flame-core {
+    animation: fire-core 0.75s ease-out both;
+}
+@keyframes fire-enrage {
+    0%   { transform: scale(1, 1) rotate(0deg); }
+    14%  { transform: scale(1.14, 1.32) rotate(-7deg); }
+    30%  { transform: scale(1.08, 1.2) rotate(6deg); }
+    46%  { transform: scale(1.16, 1.3) rotate(-4deg); }
+    64%  { transform: scale(1.05, 1.1) rotate(3deg); }
+    82%  { transform: scale(1.02, 1.03) rotate(-1deg); }
+    100% { transform: scale(1, 1) rotate(0deg); }
+}
+@keyframes fire-core {
+    0%, 100% { transform: scale(1); }
+    20% { transform: scale(1.35, 1.5); }
+    45% { transform: scale(1.15, 1.25); }
+    65% { transform: scale(1.3, 1.4); }
+}
+
+/* New: the three stars twinkle and turn, one after another (shape only,
+   no colour change). */
+.sort-icon-new .star {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+}
+.sort-icon-new.is-playing .star {
+    animation: star-twinkle 0.7s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+}
+.sort-icon-new.is-playing .star-2 { animation-delay: 0.12s; }
+.sort-icon-new.is-playing .star-3 { animation-delay: 0.24s; }
+@keyframes star-twinkle {
+    0%   { transform: scale(1) rotate(0deg); opacity: 1; }
+    28%  { transform: scale(0.35) rotate(-20deg); opacity: 0.4; }
+    62%  { transform: scale(1.35) rotate(45deg); opacity: 1; }
+    100% { transform: scale(1) rotate(90deg); opacity: 1; }
+}
+
+/* Top: the trend line draws itself, then the arrowhead. */
+.sort-icon-top.is-playing .trend,
+.sort-icon-top.is-playing .head {
+    stroke-dasharray: 1;
+}
+.sort-icon-top.is-playing .trend {
+    animation: trend-draw 0.6s cubic-bezier(0.45, 0, 0.2, 1) both;
+}
+.sort-icon-top.is-playing .head {
+    animation: trend-draw 0.3s cubic-bezier(0.3, 0, 0.2, 1) 0.48s both;
+}
+@keyframes trend-draw {
+    from { stroke-dashoffset: 1; }
+    to   { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sort-icon-hot.is-playing .flame,
+    .sort-icon-hot.is-playing .flame-core,
+    .sort-icon-new.is-playing .star,
+    .sort-icon-top.is-playing .trend,
+    .sort-icon-top.is-playing .head {
+        animation: none;
+    }
+}
+
+/* Slow sonar ring around each city on the companies map. */
+.hub-pulse {
+    animation: hub-pulse 2.8s cubic-bezier(0.2, 0.6, 0.35, 1) infinite;
+}
+@keyframes hub-pulse {
+    0% { transform: scale(1); opacity: 0.7; }
+    100% { transform: scale(2.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hub-pulse {
+        animation: none;
+        opacity: 0;
+    }
+    .company-card::before {
+        transition: none;
+    }
+}
+
+.text-gradient {
+    background: linear-gradient(180deg, #111111 0%, var(--color-brand-navy-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bg-grid-pattern {
+    background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+
+@keyframes detail-panel-enter {
+    0% {
+        opacity: 0;
+        transform: translateX(28px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes detail-panel-content-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.detail-panel-shell {
+    animation: detail-panel-enter 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.detail-panel-content-enter {
+    animation: detail-panel-content-enter 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-slot="sheet-overlay"],
+    .detail-sheet-content,
+    .detail-panel-shell,
+    .detail-panel-content-enter,
+    .explore-refer-button,
+    .explore-refer-button * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@theme inline {
+    --animate-shimmer-slide: shimmer-slide var(--speed) ease-in-out infinite alternate;
+    --animate-spin-around: spin-around calc(var(--speed) * 2) infinite linear;
+  @keyframes shimmer-slide {
+  to {
+    transform: translate(calc(100cqw - 100%), 0);
+        }
+    }
+  @keyframes spin-around {
+  0% {
+    transform: translateZ(0) rotate(0);
+        }
+  15%, 35% {
+    transform: translateZ(0) rotate(90deg);
+        }
+  65%, 85% {
+    transform: translateZ(0) rotate(270deg);
+        }
+  100% {
+    transform: translateZ(0) rotate(360deg);
+        }
+    }
+}

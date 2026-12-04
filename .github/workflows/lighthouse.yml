@@ -1,0 +1,57 @@
+name: Lighthouse CI
+
+# Why this workflow exists:
+#   Performance + SEO scores are part of Google's ranking model. Without
+#   automated checks, the bundle/critical-path quietly regresses across
+#   refactors and the only signal is a SERP drop weeks later. This
+#   workflow runs Lighthouse against the public routes on every PR and
+#   blocks the merge when category scores fall below the agreed floor.
+#
+# What it covers:
+#   - Performance, Accessibility, Best Practices, SEO categories
+#   - Each public-facing route: /, /explore, /jobs/:id (sample), /community
+#   - Both desktop and mobile profiles
+#
+# What it doesn't cover:
+#   - JS rendering correctness (covered by vitest)
+#   - End-to-end user journeys (covered by playwright)
+#   - Core Web Vitals from real users (RUM via PostHog — see docs/SEO.md)
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build the app for Lighthouse
+        run: npm run build
+        env:
+          # Sitemap generation uses the prod API; if it's unreachable
+          # in CI the script falls back to static-only, which is fine
+          # for Lighthouse since we don't audit per-job pages by URL.
+          VITE_API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
+          VITE_APP_URL: ${{ secrets.VITE_APP_URL || 'https://www.adzzat.com' }}
+
+      - name: Run Lighthouse CI
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          # The routes, the server, and the score thresholds all live in
+          # .lighthouserc.json. We serve the built SPA via `vite preview`
+          # (startServerCommand) rather than a plain static server so that
+          # client-side routes like /explore and /community resolve to
+          # index.html instead of 404ing (ERRORED_DOCUMENT_REQUEST).
+          configPath: ./.lighthouserc.json
+          uploadArtifacts: true
+          temporaryPublicStorage: true
